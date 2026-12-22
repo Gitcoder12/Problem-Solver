@@ -19,7 +19,7 @@ problem-solver = "problem_solver.cli:main"
 include = ["problem_solver*"]
 
 [tool.setuptools.package-data]
-problem_solver = []
+problem_solver = ["data/*.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
