@@ -1,0 +1,1679 @@
+{
+  "schema_version": 2,
+  "description": "Typed, auditable connections between catalog problems. Edges describe relationships between problems, never solutions. Co-investigation links are discovery aids and do not assert causation or dependency.",
+  "relationship_types": [
+    "shared-cause",
+    "dependency",
+    "enabler",
+    "trade-off",
+    "co-investigation"
+  ],
+  "clusters": [
+    {
+      "id": "cluster-01",
+      "title": "Sustaining human presence beyond Earth",
+      "problem_ids": [
+        "space-02",
+        "space-03",
+        "space-04",
+        "energy-01",
+        "materials-industry-02",
+        "health-04"
+      ]
+    },
+    {
+      "id": "cluster-02",
+      "title": "Energy transition and industrial capacity",
+      "problem_ids": [
+        "energy-02",
+        "energy-03",
+        "energy-04",
+        "climate-ecosystems-01",
+        "materials-industry-01",
+        "materials-industry-04"
+      ]
+    },
+    {
+      "id": "cluster-03",
+      "title": "Accessible and resilient urban mobility",
+      "problem_ids": [
+        "land-cities-01",
+        "land-cities-04",
+        "transport-01",
+        "transport-03",
+        "transport-06",
+        "climate-ecosystems-02"
+      ]
+    },
+    {
+      "id": "cluster-04",
+      "title": "Water, food, and climate resilience",
+      "problem_ids": [
+        "water-01",
+        "water-02",
+        "water-03",
+        "food-02",
+        "climate-ecosystems-02",
+        "land-cities-03"
+      ]
+    },
+    {
+      "id": "cluster-05",
+      "title": "Food-system sustainability",
+      "problem_ids": [
+        "food-01",
+        "food-02",
+        "food-03",
+        "food-04",
+        "water-02",
+        "climate-ecosystems-03"
+      ]
+    },
+    {
+      "id": "cluster-06",
+      "title": "Global health security",
+      "problem_ids": [
+        "health-01",
+        "health-02",
+        "health-06",
+        "governance-01",
+        "disaster-risk-03"
+      ]
+    },
+    {
+      "id": "cluster-07",
+      "title": "Trustworthy digital society",
+      "problem_ids": [
+        "computing-ai-01",
+        "computing-ai-02",
+        "computing-ai-03",
+        "computing-ai-04",
+        "governance-02",
+        "governance-03"
+      ]
+    },
+    {
+      "id": "cluster-08",
+      "title": "Responsible materials and manufacturing",
+      "problem_ids": [
+        "materials-industry-01",
+        "materials-industry-03",
+        "materials-industry-04",
+        "energy-05",
+        "climate-ecosystems-01"
+      ]
+    },
+    {
+      "id": "cluster-09",
+      "title": "Climate adaptation and ecosystem stability",
+      "problem_ids": [
+        "climate-ecosystems-01",
+        "climate-ecosystems-02",
+        "climate-ecosystems-03",
+        "climate-ecosystems-04",
+        "water-05",
+        "disaster-risk-04"
+      ]
+    },
+    {
+      "id": "cluster-10",
+      "title": "Inclusive economic opportunity",
+      "problem_ids": [
+        "economics-society-01",
+        "economics-society-02",
+        "economics-society-04",
+        "education-01",
+        "governance-04"
+      ]
+    },
+    {
+      "id": "cluster-11",
+      "title": "Low-impact transport systems",
+      "problem_ids": [
+        "transport-02",
+        "transport-04",
+        "transport-05",
+        "energy-03",
+        "climate-ecosystems-01"
+      ]
+    },
+    {
+      "id": "cluster-12",
+      "title": "Fundamental questions about the universe and life",
+      "problem_ids": [
+        "fundamental-science-01",
+        "fundamental-science-02",
+        "fundamental-science-03",
+        "fundamental-science-04",
+        "space-05"
+      ]
+    },
+    {
+      "id": "cluster-13",
+      "title": "Governance of shared risks",
+      "problem_ids": [
+        "governance-01",
+        "governance-02",
+        "governance-03",
+        "governance-06",
+        "computing-ai-01"
+      ]
+    },
+    {
+      "id": "cluster-14",
+      "title": "Learning and human capability",
+      "problem_ids": [
+        "education-01",
+        "education-02",
+        "education-03",
+        "education-05",
+        "economics-society-02"
+      ]
+    },
+    {
+      "id": "cluster-15",
+      "title": "Disaster-resilient communities",
+      "problem_ids": [
+        "disaster-risk-01",
+        "disaster-risk-02",
+        "disaster-risk-03",
+        "disaster-risk-04",
+        "land-cities-06"
+      ]
+    },
+    {
+      "id": "cluster-16",
+      "title": "Ocean and freshwater health",
+      "problem_ids": [
+        "oceans-01",
+        "oceans-02",
+        "oceans-03",
+        "oceans-04",
+        "water-06",
+        "climate-ecosystems-03"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "climate-ecosystems-01",
+      "target": "disaster-risk-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-01",
+      "target": "energy-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-01",
+      "target": "energy-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-01",
+      "target": "energy-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-01",
+      "target": "energy-05",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-01",
+      "target": "materials-industry-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-01",
+      "target": "materials-industry-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-01",
+      "target": "materials-industry-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-01",
+      "target": "transport-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-01",
+      "target": "transport-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-01",
+      "target": "transport-05",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-01",
+      "target": "water-05",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-02",
+      "target": "disaster-risk-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-02",
+      "target": "food-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-02",
+      "target": "land-cities-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-02",
+      "target": "land-cities-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-02",
+      "target": "land-cities-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-02",
+      "target": "transport-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-02",
+      "target": "transport-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-02",
+      "target": "transport-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-02",
+      "target": "water-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-02",
+      "target": "water-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-02",
+      "target": "water-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-02",
+      "target": "water-05",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-03",
+      "target": "disaster-risk-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-03",
+      "target": "food-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-03",
+      "target": "food-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-03",
+      "target": "food-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-03",
+      "target": "food-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-03",
+      "target": "oceans-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-03",
+      "target": "oceans-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-03",
+      "target": "oceans-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-03",
+      "target": "oceans-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-03",
+      "target": "water-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-03",
+      "target": "water-05",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-03",
+      "target": "water-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-04",
+      "target": "disaster-risk-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "climate-ecosystems-04",
+      "target": "water-05",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "computing-ai-01",
+      "target": "computing-ai-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "computing-ai-01",
+      "target": "computing-ai-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "computing-ai-01",
+      "target": "computing-ai-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "computing-ai-01",
+      "target": "governance-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "computing-ai-01",
+      "target": "governance-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "computing-ai-01",
+      "target": "governance-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "computing-ai-01",
+      "target": "governance-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "computing-ai-02",
+      "target": "computing-ai-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "computing-ai-02",
+      "target": "computing-ai-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "computing-ai-02",
+      "target": "governance-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "computing-ai-02",
+      "target": "governance-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "computing-ai-03",
+      "target": "computing-ai-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "computing-ai-03",
+      "target": "governance-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "computing-ai-03",
+      "target": "governance-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "computing-ai-04",
+      "target": "governance-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "computing-ai-04",
+      "target": "governance-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "disaster-risk-01",
+      "target": "disaster-risk-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "disaster-risk-01",
+      "target": "disaster-risk-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "disaster-risk-01",
+      "target": "disaster-risk-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "disaster-risk-01",
+      "target": "land-cities-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "disaster-risk-02",
+      "target": "disaster-risk-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "disaster-risk-02",
+      "target": "disaster-risk-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "disaster-risk-02",
+      "target": "land-cities-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "disaster-risk-03",
+      "target": "disaster-risk-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "disaster-risk-03",
+      "target": "governance-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "disaster-risk-03",
+      "target": "health-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "disaster-risk-03",
+      "target": "health-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "disaster-risk-03",
+      "target": "health-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "disaster-risk-03",
+      "target": "land-cities-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "disaster-risk-04",
+      "target": "land-cities-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "disaster-risk-04",
+      "target": "water-05",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "economics-society-01",
+      "target": "economics-society-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "economics-society-01",
+      "target": "economics-society-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "economics-society-01",
+      "target": "education-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "economics-society-01",
+      "target": "governance-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "economics-society-02",
+      "target": "economics-society-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "economics-society-02",
+      "target": "education-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "economics-society-02",
+      "target": "education-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "economics-society-02",
+      "target": "education-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "economics-society-02",
+      "target": "education-05",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "economics-society-02",
+      "target": "governance-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "economics-society-04",
+      "target": "education-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "economics-society-04",
+      "target": "governance-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "education-01",
+      "target": "education-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "education-01",
+      "target": "education-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "education-01",
+      "target": "education-05",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "education-01",
+      "target": "governance-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "education-02",
+      "target": "education-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "education-02",
+      "target": "education-05",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "education-03",
+      "target": "education-05",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-01",
+      "target": "health-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-01",
+      "target": "materials-industry-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-01",
+      "target": "space-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-01",
+      "target": "space-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-01",
+      "target": "space-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-02",
+      "target": "energy-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-02",
+      "target": "energy-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-02",
+      "target": "materials-industry-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-02",
+      "target": "materials-industry-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-03",
+      "target": "energy-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-03",
+      "target": "materials-industry-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-03",
+      "target": "materials-industry-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-03",
+      "target": "transport-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-03",
+      "target": "transport-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-03",
+      "target": "transport-05",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-04",
+      "target": "materials-industry-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-04",
+      "target": "materials-industry-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-05",
+      "target": "materials-industry-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-05",
+      "target": "materials-industry-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "energy-05",
+      "target": "materials-industry-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "food-01",
+      "target": "food-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "food-01",
+      "target": "food-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "food-01",
+      "target": "food-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "food-01",
+      "target": "water-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "food-02",
+      "target": "food-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "food-02",
+      "target": "food-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "food-02",
+      "target": "land-cities-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "food-02",
+      "target": "water-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "food-02",
+      "target": "water-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "food-02",
+      "target": "water-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "food-03",
+      "target": "food-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "food-03",
+      "target": "water-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "food-04",
+      "target": "water-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "fundamental-science-01",
+      "target": "fundamental-science-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "fundamental-science-01",
+      "target": "fundamental-science-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "fundamental-science-01",
+      "target": "fundamental-science-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "fundamental-science-01",
+      "target": "space-05",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "fundamental-science-02",
+      "target": "fundamental-science-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "fundamental-science-02",
+      "target": "fundamental-science-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "fundamental-science-02",
+      "target": "space-05",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "fundamental-science-03",
+      "target": "fundamental-science-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "fundamental-science-03",
+      "target": "space-05",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "fundamental-science-04",
+      "target": "space-05",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "governance-01",
+      "target": "governance-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "governance-01",
+      "target": "governance-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "governance-01",
+      "target": "governance-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "governance-01",
+      "target": "health-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "governance-01",
+      "target": "health-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "governance-01",
+      "target": "health-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "governance-02",
+      "target": "governance-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "governance-02",
+      "target": "governance-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "governance-03",
+      "target": "governance-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "health-01",
+      "target": "health-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "health-01",
+      "target": "health-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "health-02",
+      "target": "health-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "health-04",
+      "target": "materials-industry-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "health-04",
+      "target": "space-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "health-04",
+      "target": "space-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "health-04",
+      "target": "space-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "land-cities-01",
+      "target": "land-cities-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "land-cities-01",
+      "target": "transport-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "land-cities-01",
+      "target": "transport-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "land-cities-01",
+      "target": "transport-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "land-cities-03",
+      "target": "water-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "land-cities-03",
+      "target": "water-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "land-cities-03",
+      "target": "water-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "land-cities-04",
+      "target": "transport-01",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "land-cities-04",
+      "target": "transport-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "land-cities-04",
+      "target": "transport-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "materials-industry-01",
+      "target": "materials-industry-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "materials-industry-01",
+      "target": "materials-industry-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "materials-industry-02",
+      "target": "space-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "materials-industry-02",
+      "target": "space-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "materials-industry-02",
+      "target": "space-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "materials-industry-03",
+      "target": "materials-industry-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "oceans-01",
+      "target": "oceans-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "oceans-01",
+      "target": "oceans-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "oceans-01",
+      "target": "oceans-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "oceans-01",
+      "target": "water-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "oceans-02",
+      "target": "oceans-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "oceans-02",
+      "target": "oceans-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "oceans-02",
+      "target": "water-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "oceans-03",
+      "target": "oceans-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "oceans-03",
+      "target": "water-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "oceans-04",
+      "target": "water-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "space-02",
+      "target": "space-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "space-02",
+      "target": "space-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "space-03",
+      "target": "space-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "transport-01",
+      "target": "transport-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "transport-01",
+      "target": "transport-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "transport-02",
+      "target": "transport-04",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "transport-02",
+      "target": "transport-05",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "transport-03",
+      "target": "transport-06",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "transport-04",
+      "target": "transport-05",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "water-01",
+      "target": "water-02",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "water-01",
+      "target": "water-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    },
+    {
+      "source": "water-02",
+      "target": "water-03",
+      "relationship_type": "co-investigation",
+      "direction": "undirected",
+      "basis": "existing-related-ids",
+      "rationale": "The catalog already cross-references these records. The specific causal or directional mechanism has not yet been classified."
+    }
+  ]
+}

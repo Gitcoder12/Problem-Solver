@@ -1,49 +1,138 @@
 """Command-line browser for the global problem atlas."""
 from __future__ import annotations
-import argparse,sys
-from .catalog import catalog_stats,load_catalog,search_catalog,validate_catalog
+
+import argparse
+import sys
+
+from .catalog import catalog_stats, load_catalog, search_catalog, validate_catalog
+from .relationships import load_relationships, validate_relationships
+
 
 def build_parser():
- p=argparse.ArgumentParser(prog="problem-solver",description="Browse the global problem atlas; no solutions are included.")
- p.add_argument("--catalog",help="Path to a schema-v2 problem catalog JSON file.")
- s=p.add_subparsers(dest="command",required=True)
- s.add_parser("list",help="List all indexed problems.")
- q=s.add_parser("search",help="Search problems by words and filters.");q.add_argument("query",nargs="?",default="");q.add_argument("--field");q.add_argument("--risk",choices=("critical","high","medium","low"));q.add_argument("--tag")
- d=s.add_parser("show",help="Show a problem and its context.");d.add_argument("problem_id")
- s.add_parser("stats",help="Show counts by field, risk, and horizon.");s.add_parser("validate",help="Validate records and relationships.")
- return p
+    parser = argparse.ArgumentParser(
+        prog="problem-solver",
+        description="Browse the global problem atlas; no solutions are included.",
+    )
+    parser.add_argument("--catalog", help="Path to a schema-v2 problem catalog JSON file.")
+    sub = parser.add_subparsers(dest="command", required=True)
+    sub.add_parser("list", help="List all indexed problems.")
+    search = sub.add_parser("search", help="Search problems by words and filters.")
+    search.add_argument("query", nargs="?", default="")
+    search.add_argument("--field")
+    search.add_argument("--risk", choices=("critical", "high", "medium", "low"))
+    search.add_argument("--tag")
+    show = sub.add_parser("show", help="Show a problem and its context.")
+    show.add_argument("problem_id")
+    connections = sub.add_parser("connections", help="Show mapped relationships for a problem.")
+    connections.add_argument("problem_id")
+    sub.add_parser("stats", help="Show counts by field, risk, and horizon.")
+    sub.add_parser("validate", help="Validate records and the relationship graph.")
+    return parser
 
-def print_problem(p,full=False):
- print(f"{p.id} | {p.title} | {p.risk_level.upper()} | {p.field} / {p.subfield}")
- print(f"  Problem: {p.problem}")
- if full:
-  print(f"  Why it matters: {p.why_it_matters}\n  Barriers: {p.barriers}\n  If unresolved: {p.if_unresolved}")
-  print(f"  Horizon: {p.horizon}; status: {p.status}\n  Related: {', '.join(p.related_ids) or 'not mapped'}\n  Sources: {', '.join(p.source_refs)}")
+
+def print_problem(problem, full=False):
+    print(f"{problem.id} | {problem.title} | {problem.risk_level.upper()} | {problem.field} / {problem.subfield}")
+    print(f"  Problem: {problem.problem}")
+    if full:
+        print(
+            f"  Why it matters: {problem.why_it_matters}\n"
+            f"  Barriers: {problem.barriers}\n"
+            f"  If unresolved: {problem.if_unresolved}"
+        )
+        print(f"  Horizon: {problem.horizon}; status: {problem.status}")
+        print(f"  Related IDs: {', '.join(problem.related_ids) or 'not mapped'}")
+        print(f"  Sources: {', '.join(problem.source_refs)}")
+
 
 def main(argv=None):
- a=build_parser().parse_args(argv)
- try: ps=load_catalog(a.catalog) if a.catalog else load_catalog()
- except ValueError as e: print(f"error: {e}",file=sys.stderr);return 2
- if a.command=="list":
-  for p in search_catalog(ps): print_problem(p)
-  print(f"\n{len(ps)} problems across {len({p.field for p in ps})} fields");return 0
- if a.command=="search":
-  matches=search_catalog(ps,a.query,field=a.field,risk=a.risk,tag=a.tag)
-  for p in matches: print_problem(p)
-  print(f"\n{len(matches)} match(es)");return 0
- if a.command=="show":
-  p=next((x for x in ps if x.id==a.problem_id),None)
-  if p is None: print(f"Problem not found: {a.problem_id}",file=sys.stderr);return 1
-  print_problem(p,full=True);return 0
- if a.command=="stats":
-  st=catalog_stats(ps);print(f"Total: {st['total']}")
-  for group in ("fields","risk_levels","horizons"):
-   print(group.replace("_"," ").title()+":")
-   for name,count in st[group].items():print(f"  {name}: {count}")
-  return 0
- if a.command=="validate":
-  errors=validate_catalog(ps)
-  if errors: print("\n".join(f"- {e}" for e in errors),file=sys.stderr);return 1
-  print(f"Catalog valid: {len(ps)} problems across {len({p.field for p in ps})} fields.");return 0
- return 2
-if __name__=="__main__": raise SystemExit(main())
+    args = build_parser().parse_args(argv)
+    try:
+        problems = load_catalog(args.catalog) if args.catalog else load_catalog()
+    except ValueError as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 2
+
+    if args.command == "list":
+        for problem in search_catalog(problems):
+            print_problem(problem)
+        print(f"\n{len(problems)} problems across {len({p.field for p in problems})} fields")
+        return 0
+
+    if args.command == "search":
+        matches = search_catalog(problems, args.query, field=args.field, risk=args.risk, tag=args.tag)
+        for problem in matches:
+            print_problem(problem)
+        print(f"\n{len(matches)} match(es)")
+        return 0
+
+    if args.command == "show":
+        problem = next((item for item in problems if item.id == args.problem_id), None)
+        if problem is None:
+            print(f"Problem not found: {args.problem_id}", file=sys.stderr)
+            return 1
+        print_problem(problem, full=True)
+        return 0
+
+    if args.command == "connections":
+        problem = next((item for item in problems if item.id == args.problem_id), None)
+        if problem is None:
+            print(f"Problem not found: {args.problem_id}", file=sys.stderr)
+            return 1
+        try:
+            graph = load_relationships()
+        except ValueError as exc:
+            print(f"error: {exc}", file=sys.stderr)
+            return 2
+        matches = [
+            edge for edge in graph["edges"]
+            if args.problem_id in {edge.get("source"), edge.get("target")}
+        ]
+        print(f"{problem.id} | {problem.title}")
+        if not matches:
+            print("No mapped connections yet.")
+        for edge in matches:
+            other_id = edge["target"] if edge["source"] == args.problem_id else edge["source"]
+            other = next((item for item in problems if item.id == other_id), None)
+            title = other.title if other else other_id
+            print(f"- {edge['relationship_type']} [{edge['direction']}]: {other_id} — {title}")
+            print(f"  {edge['rationale']}")
+        clusters = [
+            cluster for cluster in graph["clusters"]
+            if args.problem_id in cluster.get("problem_ids", [])
+        ]
+        if clusters:
+            print("Clusters:")
+            for cluster in clusters:
+                print(f"- {cluster['title']} ({cluster['id']})")
+        return 0
+
+    if args.command == "stats":
+        stats = catalog_stats(problems)
+        print(f"Total: {stats['total']}")
+        for group in ("fields", "risk_levels", "horizons"):
+            print(group.replace("_", " ").title() + ":")
+            for name, count in stats[group].items():
+                print(f"  {name}: {count}")
+        return 0
+
+    if args.command == "validate":
+        errors = validate_catalog(problems)
+        try:
+            graph = load_relationships()
+            errors.extend(validate_relationships(graph, {p.id for p in problems}))
+        except ValueError as exc:
+            errors.append(str(exc))
+        if errors:
+            print("\n".join(f"- {error}" for error in errors), file=sys.stderr)
+            return 1
+        print(
+            f"Catalog valid: {len(problems)} problems, "
+            f"{len(graph['edges'])} relationship edges, "
+            f"{len(graph['clusters'])} clusters."
+        )
+        return 0
+    return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
