@@ -103,3 +103,19 @@ No finite catalog can honestly claim to contain *all* human problems. This relea
 6. Consequences of inaction are visible, including who or what bears the risk.
 7. Community contributions should expand coverage without duplicating or exaggerating claims.
 8. Relationship labels must be justified; unknown mechanisms remain unclassified rather than being presented as causal facts.
+
+## Science magazines & research journals
+
+This is a cross-disciplinary problem atlas, so no single journal list can represent every field. Use the subject-specific sources attached to each problem record and preserve their provenance.
+
+**Cross-disciplinary science magazines**
+- [Quanta Magazine](https://www.quantamagazine.org/) — mathematics, physics, computer science and life sciences.
+- [New Scientist](https://www.newscientist.com/) — science and technology reporting.
+- [Scientific American](https://www.scientificamerican.com/) — science, engineering and society.
+
+**Broad peer-reviewed research**
+- [Nature](https://www.nature.com/) — multidisciplinary research.
+- [Science](https://www.science.org/) — multidisciplinary research.
+- [Proceedings of the National Academy of Sciences (PNAS)](https://www.pnas.org/) — multidisciplinary research.
+
+**Evidence rule:** select field-specific journals for each problem. Store the exact source, publication type, DOI/URL, date, method and limitations; never treat a magazine article as a peer-reviewed paper.
