@@ -10,7 +10,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
-DEFAULT_CATALOG = Path(__file__).resolve().parent.parent / "data" / "problems.json"
+DEFAULT_CATALOG = Path(__file__).resolve().parent / "data" / "problems.json"
 DIFFICULTIES = {"easy", "medium", "hard"}
 REQUIRED_FIELDS = {"id", "title", "topic", "difficulty", "source", "url", "tags"}
 ID_PATTERN = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
