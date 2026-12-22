@@ -9,6 +9,11 @@ class RelationshipGraphTests(unittest.TestCase):
         self.problems = load_catalog()
         self.graph = load_relationships()
         self.known_ids = {problem.id for problem in self.problems}
+        self.expected_pairs = {
+            tuple(sorted((problem.id, related_id)))
+            for problem in self.problems
+            for related_id in problem.related_ids
+        }
 
     def test_graph_has_typed_edges_and_clusters(self):
         self.assertGreaterEqual(len(self.graph["edges"]), 150)
@@ -20,6 +25,36 @@ class RelationshipGraphTests(unittest.TestCase):
 
     def test_every_edge_resolves_and_has_rationale(self):
         self.assertEqual(validate_relationships(self.graph, self.known_ids), [])
+
+    def test_graph_matches_catalog_cross_references(self):
+        self.assertEqual(
+            validate_relationships(
+                self.graph, self.known_ids, expected_pairs=self.expected_pairs
+            ),
+            [],
+        )
+
+    def test_missing_catalog_edge_is_rejected(self):
+        graph = dict(self.graph)
+        graph["edges"] = list(self.graph["edges"][:-1])
+        errors = validate_relationships(
+            graph, self.known_ids, expected_pairs=self.expected_pairs
+        )
+        self.assertTrue(any("missing catalog cross-reference edges" in error for error in errors))
+
+    def test_unbacked_graph_edge_is_rejected(self):
+        graph = dict(self.graph)
+        graph["edges"] = list(self.graph["edges"]) + [{
+            "source": "space-01",
+            "target": "space-02",
+            "relationship_type": "co-investigation",
+            "direction": "undirected",
+            "rationale": "test",
+        }]
+        errors = validate_relationships(
+            graph, self.known_ids, expected_pairs=self.expected_pairs
+        )
+        self.assertTrue(any("edges without catalog cross-references" in error for error in errors))
 
     def test_edges_are_unique_and_non_reflexive(self):
         pairs = [(edge["source"], edge["target"]) for edge in self.graph["edges"]]

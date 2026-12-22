@@ -12,7 +12,7 @@ This repository catalogs problems—not solutions, coding exercises, or answer d
 - [Structured problem catalog](problem_solver/data/problems.json) — machine-readable records for people, scripts, and AI models.
 - [Problem relationships](problem_solver/data/relationships.json) — typed graph edges and cross-field clusters connecting related problems.
 - [Catalog schema](docs/CATALOG_SCHEMA.md) — how to read and contribute records.
-- [Relationship methodology](docs/PROBLEM_RELATIONSHIPS.md) — dependencies, shared causes, opportunities, and risk.
+- [Relationship methodology](docs/PROBLEM_RELATIONSHIPS.md) — relationship integrity, evidence limitations, and risk methodology.
 - [Sources and evidence policy](sources/README.md) — provenance and uncertainty rules.
 
 ## What every problem record contains

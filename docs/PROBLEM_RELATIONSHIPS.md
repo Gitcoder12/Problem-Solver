@@ -17,15 +17,29 @@ Problem-Solver maps the problem space; it does not prescribe answers.
 - **Trade-off:** addressing one problem may worsen another if impacts are not managed.
 - **Co-investigation:** problems share context, data, stakeholders, infrastructure, or research methods and may be studied together. This does not assert causation.
 
-The current 185 edges are conservatively normalized from the catalog's pre-existing `related_ids` cross-references and are labelled **co-investigation**. Their specific mechanisms have not yet been classified. This avoids inventing causal claims. Future edits may use a more specific type only when the rationale explains the connection and the evidence supports it.
+The current graph contains 185 **co-investigation** edges conservatively normalized from the catalog's pre-existing `related_ids` cross-references. Their specific mechanisms have not yet been individually classified. This avoids inventing causal claims. A future edge may use a more specific type only when its rationale and evidence justify that classification.
+
+### Integrity rules
+
+- Every edge endpoint must resolve to a catalog problem.
+- Every catalog `related_ids` cross-reference must have exactly one matching undirected graph edge, and every graph edge must be represented by a catalog cross-reference.
+- Self-links, duplicate edges, duplicate cluster members, and unknown cluster members are invalid.
+- Every edge needs a non-empty plain-language rationale.
+- The graph's declared relationship types must match supported types.
+- Run `problem-solver validate` or `python -m unittest discover -s tests -v` after editing either file.
 
 ### Direction and evidence
 
 - Use `undirected` when the connection is mutual or its direction is not established.
 - Use `directed` only when the source-to-target relationship has a defensible direction.
-- Every edge needs a plain-language rationale.
 - A relationship is a curated model of a possible connection, not proof of causation.
 - Do not create edges solely because two problems share a broad topic.
+
+## Research gaps and source quality
+
+The current catalog's `source_refs` identify relevant source organizations, not article-level citations for every statement. They are discovery pointers, not proof that an organization endorses the record wording or its qualitative risk assessment. Do not assign evidence grades or claim a research gap is established until a specific source, publication date, geographic scope, and claim are recorded.
+
+A research gap should describe a clearly bounded uncertainty in the available evidence—not simply restate a barrier or ask a generic question. Keep proposed answers, implementation plans, and recommendations out of public records. When direct evidence is added, record the source URL and publication date alongside the specific claim it supports, and preserve disagreement or uncertainty.
 
 ## Risk if unresolved
 

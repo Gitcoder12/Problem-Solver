@@ -119,7 +119,18 @@ def main(argv=None):
         errors = validate_catalog(problems)
         try:
             graph = load_relationships()
-            errors.extend(validate_relationships(graph, {p.id for p in problems}))
+            expected_pairs = {
+                tuple(sorted((problem.id, related_id)))
+                for problem in problems
+                for related_id in problem.related_ids
+            }
+            errors.extend(
+                validate_relationships(
+                    graph,
+                    {problem.id for problem in problems},
+                    expected_pairs=expected_pairs,
+                )
+            )
         except ValueError as exc:
             errors.append(str(exc))
         if errors:
@@ -128,7 +139,7 @@ def main(argv=None):
         print(
             f"Catalog valid: {len(problems)} problems, "
             f"{len(graph['edges'])} relationship edges, "
-            f"{len(graph['clusters'])} clusters."
+            f"{len(graph['clusters'])} clusters; catalog and graph references agree."
         )
         return 0
     return 2
