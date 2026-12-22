@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 from typing import Any
 
-DEFAULT_RELATIONSHIPS = Path(__file__).resolve().parent.parent / "catalog" / "relationships.json"
+DEFAULT_RELATIONSHIPS = Path(__file__).resolve().parent / "data" / "relationships.json"
 RELATIONSHIP_TYPES = {"shared-cause", "dependency", "enabler", "trade-off", "co-investigation"}
 
 
