@@ -4,7 +4,7 @@ Problem-Solver maps the problem space; it does not prescribe answers.
 
 ## Relationship graph
 
-`catalog/relationships.json` is the canonical graph. It contains two complementary structures:
+`problem_solver/data/relationships.json` is the canonical graph. It contains two complementary structures:
 
 - **Edges** connect pairs of problem records and carry a relationship type, direction, and rationale.
 - **Clusters** group several records that share a broad investigation area. Cluster membership is not a claim that every member has a direct edge to every other member.
