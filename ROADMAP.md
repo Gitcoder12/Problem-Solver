@@ -1,28 +1,19 @@
 # Roadmap
 
-## Stage 1 — Catalog MVP
-- [x] Structured JSON catalog
-- [x] Stable problem identifiers and metadata validation
-- [x] Search by terms, topic, difficulty and tag
-- [x] CLI list, search, show, stats and validate commands
-- [x] Standard-library test suite and CI matrix
+## Global Problem Atlas — baseline
+- [x] Replace the coding-practice interpretation with a cross-disciplinary problem inventory.
+- [x] Establish a broad field taxonomy and curated baseline records.
+- [x] Describe problem, importance, barriers, and consequences if unresolved.
+- [x] Add cross-field relationship clusters and related IDs.
+- [x] Document qualitative risk, time horizon, uncertainty, and evidence rules.
+- [x] Provide CLI list/search/show/stats/validate support for the global catalog.
 
-## Stage 2 — Learning workflow
-- [ ] Pattern taxonomy with prerequisite relationships
-- [ ] Curated tracks for DSA, mathematics and competitive programming
-- [ ] Difficulty progression and recommended next-problem logic
-- [ ] Optional local progress file (never committed by default)
+## Continuous catalog improvement
+- [ ] Expand every field with region-specific and community-defined problems.
+- [ ] Attach direct, claim-level research and institutional references to individual records.
+- [ ] Review risk and horizon labels with domain experts; retain disagreement where it exists.
+- [ ] Add explicit relationship types (shared cause, dependency, enabler, trade-off, co-investigation) to each edge.
+- [ ] Add coverage audits to detect empty fields, duplicate concepts, and weakly sourced records.
+- [ ] Add a visual graph and field browser only after the relationship data is sufficiently reviewed.
 
-## Stage 3 — Solution workspace
-- [ ] Language-tagged solution directories
-- [ ] Per-problem examples and edge-case tests
-- [ ] Complexity notes and explanation templates
-- [ ] Clear distinction between reference solutions and personal attempts
-
-## Stage 4 — Quality and integrations
-- [ ] Import/export formats for external problem lists
-- [ ] Duplicate detection and source-link health checks
-- [ ] Benchmark harness for algorithm comparisons
-- [ ] Static site or richer interface only when the catalog size justifies it
-
-Roadmap items are proposals, not implemented features.
+No solution repository, solution generator, or answer library is planned. The project remains a problem catalog.

@@ -1,65 +1,2575 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
+  "scope": "cross-disciplinary inventory of persistent real-world problems; not an exhaustive list of every possible problem",
+  "problem_count": 96,
+  "fields": [
+    {
+      "id": "space",
+      "name": "Space & Astronomy",
+      "problem_count": 6,
+      "primary_source": "NASA",
+      "source_url": "https://www.nasa.gov/"
+    },
+    {
+      "id": "energy",
+      "name": "Energy & Power",
+      "problem_count": 6,
+      "primary_source": "International Energy Agency",
+      "source_url": "https://www.iea.org/"
+    },
+    {
+      "id": "land-cities",
+      "name": "Land, Cities & Infrastructure",
+      "problem_count": 6,
+      "primary_source": "UN-Habitat",
+      "source_url": "https://unhabitat.org/"
+    },
+    {
+      "id": "water",
+      "name": "Water & Sanitation",
+      "problem_count": 6,
+      "primary_source": "UN-Water",
+      "source_url": "https://www.unwater.org/"
+    },
+    {
+      "id": "food",
+      "name": "Food & Agriculture",
+      "problem_count": 6,
+      "primary_source": "Food and Agriculture Organization",
+      "source_url": "https://www.fao.org/"
+    },
+    {
+      "id": "health",
+      "name": "Health & Biology",
+      "problem_count": 6,
+      "primary_source": "World Health Organization",
+      "source_url": "https://www.who.int/"
+    },
+    {
+      "id": "computing-ai",
+      "name": "Computing, AI & Information",
+      "problem_count": 6,
+      "primary_source": "NIST",
+      "source_url": "https://www.nist.gov/artificial-intelligence"
+    },
+    {
+      "id": "materials-industry",
+      "name": "Materials, Manufacturing & Industry",
+      "problem_count": 6,
+      "primary_source": "International Energy Agency",
+      "source_url": "https://www.iea.org/topics/industry"
+    },
+    {
+      "id": "climate-ecosystems",
+      "name": "Climate & Ecosystems",
+      "problem_count": 6,
+      "primary_source": "IPCC",
+      "source_url": "https://www.ipcc.ch/"
+    },
+    {
+      "id": "economics-society",
+      "name": "Economics, Work & Society",
+      "problem_count": 6,
+      "primary_source": "World Bank",
+      "source_url": "https://www.worldbank.org/"
+    },
+    {
+      "id": "transport",
+      "name": "Transportation & Logistics",
+      "problem_count": 6,
+      "primary_source": "International Transport Forum",
+      "source_url": "https://www.itf-oecd.org/"
+    },
+    {
+      "id": "fundamental-science",
+      "name": "Fundamental Science & Mathematics",
+      "problem_count": 6,
+      "primary_source": "National Science Foundation",
+      "source_url": "https://www.nsf.gov/"
+    },
+    {
+      "id": "oceans",
+      "name": "Oceans & Marine Systems",
+      "problem_count": 6,
+      "primary_source": "UNESCO Intergovernmental Oceanographic Commission",
+      "source_url": "https://ioc.unesco.org/"
+    },
+    {
+      "id": "governance",
+      "name": "Governance, Law & Collective Action",
+      "problem_count": 6,
+      "primary_source": "United Nations",
+      "source_url": "https://www.un.org/"
+    },
+    {
+      "id": "education",
+      "name": "Education, Knowledge & Human Potential",
+      "problem_count": 6,
+      "primary_source": "UNESCO",
+      "source_url": "https://www.unesco.org/en/education"
+    },
+    {
+      "id": "disaster-risk",
+      "name": "Disaster Risk & Human Security",
+      "problem_count": 6,
+      "primary_source": "UN Office for Disaster Risk Reduction",
+      "source_url": "https://www.undrr.org/"
+    }
+  ],
   "problems": [
     {
-      "id": "two-sum",
-      "title": "Two Sum",
-      "topic": "Arrays and Hashing",
-      "difficulty": "easy",
-      "source": "LeetCode",
-      "url": "https://leetcode.com/problems/two-sum/",
-      "tags": ["array", "hash-map", "complement"],
-      "summary": "Find two indices whose values add to a target; a canonical hash-map lookup pattern."
+      "id": "space-01",
+      "title": "Affordable access to orbit",
+      "field": "Space & Astronomy",
+      "subfield": "Launch economics",
+      "problem": "Reduce the cost and operational complexity of placing payloads and people into orbit.",
+      "why_it_matters": "High launch costs restrict scientific missions, infrastructure, and access to space.",
+      "barriers": "Reusable systems, propulsion, turnaround, reliability, and regulatory constraints.",
+      "if_unresolved": "Fewer missions and slower development of space infrastructure.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "space",
+        "launch-economics"
+      ],
+      "source_refs": [
+        "NASA"
+      ],
+      "related_ids": []
     },
     {
-      "id": "product-of-array-except-self",
-      "title": "Product of Array Except Self",
-      "topic": "Arrays and Hashing",
-      "difficulty": "medium",
-      "source": "LeetCode",
-      "url": "https://leetcode.com/problems/product-of-array-except-self/",
-      "tags": ["array", "prefix-product", "suffix-product"],
-      "summary": "Combine prefix and suffix products without division."
+      "id": "space-02",
+      "title": "Long-duration human spaceflight",
+      "field": "Space & Astronomy",
+      "subfield": "Human space systems",
+      "problem": "Keep crews healthy and operational during missions lasting months or years beyond low Earth orbit.",
+      "why_it_matters": "Needed for sustained lunar and Mars exploration.",
+      "barriers": "Radiation, isolation, microgravity, life support, medical autonomy, and resupply.",
+      "if_unresolved": "Crew health risks and inability to sustain deep-space missions.",
+      "risk_level": "critical",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "space",
+        "human-space-systems"
+      ],
+      "source_refs": [
+        "NASA"
+      ],
+      "related_ids": [
+        "energy-01",
+        "health-04",
+        "materials-industry-02",
+        "space-03",
+        "space-04"
+      ]
     },
     {
-      "id": "search-in-rotated-sorted-array",
-      "title": "Search in Rotated Sorted Array",
-      "topic": "Binary Search",
-      "difficulty": "medium",
-      "source": "LeetCode",
-      "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
-      "tags": ["binary-search", "sorted-array", "invariant"],
-      "summary": "Use the sorted half to maintain a logarithmic search."
+      "id": "space-03",
+      "title": "Radiation protection beyond Earth's magnetosphere",
+      "field": "Space & Astronomy",
+      "subfield": "Space radiation",
+      "problem": "Protect humans and electronics from galactic cosmic rays and solar particle events.",
+      "why_it_matters": "Radiation exposure threatens crew health and mission reliability.",
+      "barriers": "Shielding mass, secondary particles, storm forecasting, and limited validated countermeasures.",
+      "if_unresolved": "Higher mission risk, restricted mission duration, and equipment degradation.",
+      "risk_level": "critical",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "space",
+        "space-radiation"
+      ],
+      "source_refs": [
+        "NASA"
+      ],
+      "related_ids": [
+        "energy-01",
+        "health-04",
+        "materials-industry-02",
+        "space-02",
+        "space-04"
+      ]
     },
     {
-      "id": "number-of-islands",
-      "title": "Number of Islands",
-      "topic": "Graphs",
-      "difficulty": "medium",
-      "source": "LeetCode",
-      "url": "https://leetcode.com/problems/number-of-islands/",
-      "tags": ["graph", "grid", "dfs", "bfs", "connected-components"],
-      "summary": "Count connected components in a grid using traversal."
+      "id": "space-04",
+      "title": "Closed-loop off-world life support",
+      "field": "Space & Astronomy",
+      "subfield": "Space habitats",
+      "problem": "Recycle air, water, and waste with very high reliability in isolated habitats.",
+      "why_it_matters": "Resupply from Earth is expensive and limits settlement scale.",
+      "barriers": "Biological stability, contamination, maintenance, spare parts, and system redundancy.",
+      "if_unresolved": "Habitats remain dependent on costly resupply and vulnerable to supply interruptions.",
+      "risk_level": "critical",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "space",
+        "space-habitats"
+      ],
+      "source_refs": [
+        "NASA"
+      ],
+      "related_ids": [
+        "energy-01",
+        "health-04",
+        "materials-industry-02",
+        "space-02",
+        "space-03"
+      ]
     },
     {
-      "id": "climbing-stairs",
-      "title": "Climbing Stairs",
-      "topic": "Dynamic Programming",
-      "difficulty": "easy",
-      "source": "LeetCode",
-      "url": "https://leetcode.com/problems/climbing-stairs/",
-      "tags": ["dynamic-programming", "recurrence", "fibonacci"],
-      "summary": "Derive a one-dimensional recurrence from the final step."
+      "id": "space-05",
+      "title": "Sustainable lunar and Martian settlement",
+      "field": "Space & Astronomy",
+      "subfield": "Off-world settlement",
+      "problem": "Develop settlements that can provide essential resources, infrastructure, and maintenance locally.",
+      "why_it_matters": "Enables long-term exploration and scientific activity beyond Earth.",
+      "barriers": "Local resource extraction, energy, construction, health, governance, and extreme environments.",
+      "if_unresolved": "Human presence remains temporary and dependent on Earth.",
+      "risk_level": "high",
+      "horizon": "long",
+      "status": "ongoing-challenge",
+      "tags": [
+        "space",
+        "off-world-settlement"
+      ],
+      "source_refs": [
+        "NASA"
+      ],
+      "related_ids": [
+        "fundamental-science-01",
+        "fundamental-science-02",
+        "fundamental-science-03",
+        "fundamental-science-04"
+      ]
     },
     {
-      "id": "sieve-of-eratosthenes",
-      "title": "Sieve of Eratosthenes",
-      "topic": "Mathematics",
-      "difficulty": "medium",
-      "source": "CP-Algorithms",
-      "url": "https://cp-algorithms.com/algebra/sieve-of-eratosthenes.html",
-      "tags": ["number-theory", "prime-numbers", "sieve"],
-      "summary": "Precompute primes up to a bound by marking composite multiples."
+      "id": "space-06",
+      "title": "Planetary defense against hazardous asteroids",
+      "field": "Space & Astronomy",
+      "subfield": "Planetary defense",
+      "problem": "Detect, characterize, and develop reliable responses to objects that could cause regional or global damage.",
+      "why_it_matters": "A rare impact can have consequences far beyond the affected location.",
+      "barriers": "Survey completeness, orbit uncertainty, warning time, international coordination, and response capability.",
+      "if_unresolved": "A preventable impact threat may remain undetected or unmanaged.",
+      "risk_level": "critical",
+      "horizon": "long",
+      "status": "ongoing-challenge",
+      "tags": [
+        "space",
+        "planetary-defense"
+      ],
+      "source_refs": [
+        "NASA"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "energy-01",
+      "title": "Commercially viable nuclear fusion",
+      "field": "Energy & Power",
+      "subfield": "Fusion energy",
+      "problem": "Develop fusion systems that produce reliable net electricity at competitive cost and operate continuously.",
+      "why_it_matters": "Could add a low-carbon energy option with high fuel energy density.",
+      "barriers": "Plasma confinement, materials, tritium supply, heat extraction, maintenance, and economics.",
+      "if_unresolved": "Fusion remains unavailable as a commercial electricity source.",
+      "risk_level": "high",
+      "horizon": "long",
+      "status": "ongoing-challenge",
+      "tags": [
+        "energy",
+        "fusion-energy"
+      ],
+      "source_refs": [
+        "International Energy Agency"
+      ],
+      "related_ids": [
+        "health-04",
+        "materials-industry-02",
+        "space-02",
+        "space-03",
+        "space-04"
+      ]
+    },
+    {
+      "id": "energy-02",
+      "title": "Long-duration grid-scale energy storage",
+      "field": "Energy & Power",
+      "subfield": "Energy storage",
+      "problem": "Store electricity economically across multi-day and seasonal periods.",
+      "why_it_matters": "High shares of variable renewables need reliable balancing across weather and seasons.",
+      "barriers": "Cost, cycle life, materials, efficiency, siting, and supply chains.",
+      "if_unresolved": "Renewable generation is curtailed or backed by higher-emission dispatchable power.",
+      "risk_level": "critical",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "energy",
+        "energy-storage"
+      ],
+      "source_refs": [
+        "International Energy Agency"
+      ],
+      "related_ids": [
+        "climate-ecosystems-01",
+        "energy-03",
+        "energy-04",
+        "materials-industry-01",
+        "materials-industry-04"
+      ]
+    },
+    {
+      "id": "energy-03",
+      "title": "Modernizing electricity transmission grids",
+      "field": "Energy & Power",
+      "subfield": "Grid infrastructure",
+      "problem": "Expand and operate transmission networks that can move electricity from generation to demand reliably.",
+      "why_it_matters": "Grid bottlenecks slow electrification and clean-energy deployment.",
+      "barriers": "Permitting, land access, aging assets, interconnection queues, and cyber resilience.",
+      "if_unresolved": "Power remains stranded, outages persist, and energy projects are delayed.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "energy",
+        "grid-infrastructure"
+      ],
+      "source_refs": [
+        "International Energy Agency"
+      ],
+      "related_ids": [
+        "climate-ecosystems-01",
+        "energy-02",
+        "energy-04",
+        "materials-industry-01",
+        "materials-industry-04",
+        "transport-02",
+        "transport-04",
+        "transport-05"
+      ]
+    },
+    {
+      "id": "energy-04",
+      "title": "Affordable clean energy access for all",
+      "field": "Energy & Power",
+      "subfield": "Energy access",
+      "problem": "Provide dependable, affordable modern energy to underserved communities.",
+      "why_it_matters": "Energy access underpins health, education, livelihoods, and economic development.",
+      "barriers": "Infrastructure finance, remote geography, affordability, reliability, and governance.",
+      "if_unresolved": "Communities remain exposed to energy poverty and limited opportunity.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "energy",
+        "energy-access"
+      ],
+      "source_refs": [
+        "International Energy Agency"
+      ],
+      "related_ids": [
+        "climate-ecosystems-01",
+        "energy-02",
+        "energy-03",
+        "materials-industry-01",
+        "materials-industry-04"
+      ]
+    },
+    {
+      "id": "energy-05",
+      "title": "Low-carbon industrial heat",
+      "field": "Energy & Power",
+      "subfield": "Industrial energy",
+      "problem": "Provide high-temperature process heat with substantially lower lifecycle emissions.",
+      "why_it_matters": "Steel, cement, chemicals, and other industries require large amounts of heat.",
+      "barriers": "Temperature requirements, retrofit costs, process chemistry, and energy infrastructure.",
+      "if_unresolved": "Industrial emissions remain difficult to reduce.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "energy",
+        "industrial-energy"
+      ],
+      "source_refs": [
+        "International Energy Agency"
+      ],
+      "related_ids": [
+        "climate-ecosystems-01",
+        "materials-industry-01",
+        "materials-industry-03",
+        "materials-industry-04"
+      ]
+    },
+    {
+      "id": "energy-06",
+      "title": "Safe and sustainable nuclear waste management",
+      "field": "Energy & Power",
+      "subfield": "Nuclear lifecycle",
+      "problem": "Manage radioactive waste safely over the timescales required by its hazards.",
+      "why_it_matters": "Waste stewardship is essential to public trust and responsible nuclear energy.",
+      "barriers": "Long time horizons, geological uncertainty, institutional continuity, and public consent.",
+      "if_unresolved": "Waste burdens and unresolved storage risks are transferred to future generations.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "energy",
+        "nuclear-lifecycle"
+      ],
+      "source_refs": [
+        "International Energy Agency"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "land-cities-01",
+      "title": "Urban traffic congestion",
+      "field": "Land, Cities & Infrastructure",
+      "subfield": "Urban mobility",
+      "problem": "Reduce recurring congestion while preserving access to jobs, services, and essential deliveries.",
+      "why_it_matters": "Congestion wastes time, increases emissions, and reduces economic productivity.",
+      "barriers": "Land-use patterns, induced demand, fragmented transport, pricing, and governance.",
+      "if_unresolved": "Travel times, pollution, and unequal access continue to worsen.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "land-cities",
+        "urban-mobility"
+      ],
+      "source_refs": [
+        "UN-Habitat"
+      ],
+      "related_ids": [
+        "climate-ecosystems-02",
+        "land-cities-04",
+        "transport-01",
+        "transport-03",
+        "transport-06"
+      ]
+    },
+    {
+      "id": "land-cities-02",
+      "title": "Affordable and adequate housing",
+      "field": "Land, Cities & Infrastructure",
+      "subfield": "Housing",
+      "problem": "Ensure people can access safe, adequate housing near livelihoods and essential services.",
+      "why_it_matters": "Housing affects health, opportunity, family stability, and economic mobility.",
+      "barriers": "Land prices, supply constraints, finance, infrastructure, and planning rules.",
+      "if_unresolved": "Homelessness, overcrowding, displacement, and long commutes persist.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "land-cities",
+        "housing"
+      ],
+      "source_refs": [
+        "UN-Habitat"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "land-cities-03",
+      "title": "Resilient urban drainage and flood control",
+      "field": "Land, Cities & Infrastructure",
+      "subfield": "Urban water systems",
+      "problem": "Prevent intense rainfall from causing avoidable urban flooding and infrastructure failure.",
+      "why_it_matters": "Flooding threatens lives, housing, transport, and local economies.",
+      "barriers": "Changing rainfall, impermeable surfaces, informal settlements, maintenance, and drainage capacity.",
+      "if_unresolved": "Repeated damage, displacement, disease risks, and service disruption.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "land-cities",
+        "urban-water-systems"
+      ],
+      "source_refs": [
+        "UN-Habitat"
+      ],
+      "related_ids": [
+        "climate-ecosystems-02",
+        "food-02",
+        "water-01",
+        "water-02",
+        "water-03"
+      ]
+    },
+    {
+      "id": "land-cities-04",
+      "title": "Safe and reliable public transport",
+      "field": "Land, Cities & Infrastructure",
+      "subfield": "Public transport",
+      "problem": "Provide affordable, accessible, frequent transport that connects people to opportunities.",
+      "why_it_matters": "Mobility access shapes employment, education, and social inclusion.",
+      "barriers": "Funding, integration, last-mile access, safety, land use, and operating quality.",
+      "if_unresolved": "Car dependence, exclusion, congestion, and household transport costs remain high.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "land-cities",
+        "public-transport"
+      ],
+      "source_refs": [
+        "UN-Habitat"
+      ],
+      "related_ids": [
+        "climate-ecosystems-02",
+        "land-cities-01",
+        "transport-01",
+        "transport-03",
+        "transport-06"
+      ]
+    },
+    {
+      "id": "land-cities-05",
+      "title": "Sustainable management of land and soil",
+      "field": "Land, Cities & Infrastructure",
+      "subfield": "Land stewardship",
+      "problem": "Prevent soil degradation, erosion, contamination, and unsustainable land conversion.",
+      "why_it_matters": "Healthy land supports food systems, water regulation, biodiversity, and livelihoods.",
+      "barriers": "Fragmented ownership, short-term incentives, pollution, and weak monitoring.",
+      "if_unresolved": "Productivity falls and ecosystem services are permanently damaged.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "land-cities",
+        "land-stewardship"
+      ],
+      "source_refs": [
+        "UN-Habitat"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "land-cities-06",
+      "title": "Resilient critical infrastructure",
+      "field": "Land, Cities & Infrastructure",
+      "subfield": "Infrastructure resilience",
+      "problem": "Protect transport, power, water, communications, and public facilities from cascading failures.",
+      "why_it_matters": "Modern societies depend on tightly coupled infrastructure systems.",
+      "barriers": "Aging assets, climate hazards, interdependencies, funding, and security threats.",
+      "if_unresolved": "Local failures cascade into wider economic and humanitarian disruption.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "land-cities",
+        "infrastructure-resilience"
+      ],
+      "source_refs": [
+        "UN-Habitat"
+      ],
+      "related_ids": [
+        "disaster-risk-01",
+        "disaster-risk-02",
+        "disaster-risk-03",
+        "disaster-risk-04"
+      ]
+    },
+    {
+      "id": "water-01",
+      "title": "Safe drinking water access",
+      "field": "Water & Sanitation",
+      "subfield": "Drinking water",
+      "problem": "Ensure reliable access to microbiologically and chemically safe drinking water.",
+      "why_it_matters": "Unsafe water causes preventable illness and constrains education and livelihoods.",
+      "barriers": "Infrastructure, contamination, affordability, source depletion, and maintenance.",
+      "if_unresolved": "Waterborne disease and unequal access remain entrenched.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "water",
+        "drinking-water"
+      ],
+      "source_refs": [
+        "UN-Water"
+      ],
+      "related_ids": [
+        "climate-ecosystems-02",
+        "food-02",
+        "land-cities-03",
+        "water-02",
+        "water-03"
+      ]
+    },
+    {
+      "id": "water-02",
+      "title": "Groundwater depletion",
+      "field": "Water & Sanitation",
+      "subfield": "Aquifer management",
+      "problem": "Keep groundwater withdrawals within sustainable limits while protecting dependent communities and ecosystems.",
+      "why_it_matters": "Groundwater supports agriculture, cities, and drought resilience.",
+      "barriers": "Poor measurement, unregulated pumping, energy subsidies, and slow aquifer recharge.",
+      "if_unresolved": "Wells fail, land may subside, and future water security declines.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "water",
+        "aquifer-management"
+      ],
+      "source_refs": [
+        "UN-Water"
+      ],
+      "related_ids": [
+        "climate-ecosystems-02",
+        "climate-ecosystems-03",
+        "food-01",
+        "food-02",
+        "food-03",
+        "food-04",
+        "land-cities-03",
+        "water-01",
+        "water-03"
+      ]
+    },
+    {
+      "id": "water-03",
+      "title": "Affordable low-impact desalination",
+      "field": "Water & Sanitation",
+      "subfield": "Desalination",
+      "problem": "Produce freshwater from seawater or brackish sources with lower energy, cost, and ecological impact.",
+      "why_it_matters": "Desalination can diversify water supplies in water-stressed regions.",
+      "barriers": "Energy demand, brine disposal, infrastructure cost, and marine impacts.",
+      "if_unresolved": "Water-stressed regions remain exposed to scarcity and costly supply options.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "water",
+        "desalination"
+      ],
+      "source_refs": [
+        "UN-Water"
+      ],
+      "related_ids": [
+        "climate-ecosystems-02",
+        "food-02",
+        "land-cities-03",
+        "water-01",
+        "water-02"
+      ]
+    },
+    {
+      "id": "water-04",
+      "title": "Wastewater treatment and safe reuse",
+      "field": "Water & Sanitation",
+      "subfield": "Sanitation",
+      "problem": "Collect, treat, and safely reuse wastewater at adequate coverage and quality.",
+      "why_it_matters": "Sanitation protects health and can recover water and nutrients.",
+      "barriers": "Infrastructure gaps, informal settlements, operating costs, and contamination control.",
+      "if_unresolved": "Disease, pollution, and lost reusable resources persist.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "water",
+        "sanitation"
+      ],
+      "source_refs": [
+        "UN-Water"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "water-05",
+      "title": "Transboundary water cooperation",
+      "field": "Water & Sanitation",
+      "subfield": "Water governance",
+      "problem": "Manage shared rivers and aquifers fairly across political boundaries.",
+      "why_it_matters": "Shared water systems can become sources of conflict or cooperation.",
+      "barriers": "Competing demand, data gaps, climate variability, and political distrust.",
+      "if_unresolved": "Water insecurity and diplomatic tensions increase.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "water",
+        "water-governance"
+      ],
+      "source_refs": [
+        "UN-Water"
+      ],
+      "related_ids": [
+        "climate-ecosystems-01",
+        "climate-ecosystems-02",
+        "climate-ecosystems-03",
+        "climate-ecosystems-04",
+        "disaster-risk-04"
+      ]
+    },
+    {
+      "id": "water-06",
+      "title": "Ocean plastic and microplastic pollution",
+      "field": "Water & Sanitation",
+      "subfield": "Marine pollution",
+      "problem": "Prevent plastic leakage and reduce persistent plastic pollution in marine ecosystems.",
+      "why_it_matters": "Plastic pollution affects ecosystems, fisheries, coastlines, and potentially human exposure.",
+      "barriers": "Fragmented waste systems, product design, global trade, and measurement gaps.",
+      "if_unresolved": "Pollution accumulates and cleanup becomes more difficult and expensive.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "water",
+        "marine-pollution"
+      ],
+      "source_refs": [
+        "UN-Water"
+      ],
+      "related_ids": [
+        "climate-ecosystems-03",
+        "oceans-01",
+        "oceans-02",
+        "oceans-03",
+        "oceans-04"
+      ]
+    },
+    {
+      "id": "food-01",
+      "title": "Food insecurity and malnutrition",
+      "field": "Food & Agriculture",
+      "subfield": "Food access",
+      "problem": "Ensure people can reliably obtain sufficient, nutritious, safe food.",
+      "why_it_matters": "Food insecurity harms health, learning, stability, and economic participation.",
+      "barriers": "Poverty, conflict, price shocks, distribution, and unequal access.",
+      "if_unresolved": "Preventable hunger and malnutrition continue across generations.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "food",
+        "food-access"
+      ],
+      "source_refs": [
+        "Food and Agriculture Organization"
+      ],
+      "related_ids": [
+        "climate-ecosystems-03",
+        "food-02",
+        "food-03",
+        "food-04",
+        "water-02"
+      ]
+    },
+    {
+      "id": "food-02",
+      "title": "Climate-resilient crop production",
+      "field": "Food & Agriculture",
+      "subfield": "Crop resilience",
+      "problem": "Maintain crop yields and stability under heat, drought, floods, pests, and shifting seasons.",
+      "why_it_matters": "Agriculture is exposed to changing climate and extreme weather.",
+      "barriers": "Crop genetics, water, soil, finance, local knowledge, and adaptation access.",
+      "if_unresolved": "Harvest failures and food price volatility become more frequent.",
+      "risk_level": "critical",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "food",
+        "crop-resilience"
+      ],
+      "source_refs": [
+        "Food and Agriculture Organization"
+      ],
+      "related_ids": [
+        "climate-ecosystems-02",
+        "climate-ecosystems-03",
+        "food-01",
+        "food-03",
+        "food-04",
+        "land-cities-03",
+        "water-01",
+        "water-02",
+        "water-03"
+      ]
+    },
+    {
+      "id": "food-03",
+      "title": "Soil fertility and degradation",
+      "field": "Food & Agriculture",
+      "subfield": "Soil health",
+      "problem": "Restore and maintain productive soils while limiting erosion, salinization, and nutrient loss.",
+      "why_it_matters": "Soil health underpins food production and ecosystem functions.",
+      "barriers": "Unsustainable practices, land pressure, erosion, salinity, and slow recovery.",
+      "if_unresolved": "Long-term agricultural productivity and biodiversity decline.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "food",
+        "soil-health"
+      ],
+      "source_refs": [
+        "Food and Agriculture Organization"
+      ],
+      "related_ids": [
+        "climate-ecosystems-03",
+        "food-01",
+        "food-02",
+        "food-04",
+        "water-02"
+      ]
+    },
+    {
+      "id": "food-04",
+      "title": "Food loss and waste",
+      "field": "Food & Agriculture",
+      "subfield": "Food systems",
+      "problem": "Reduce avoidable losses between production, storage, distribution, retail, and consumption.",
+      "why_it_matters": "Waste squanders land, water, energy, labor, and food that could feed people.",
+      "barriers": "Cold chains, storage, logistics, market incentives, and consumer behavior.",
+      "if_unresolved": "Environmental burdens rise while food insecurity persists.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "food",
+        "food-systems"
+      ],
+      "source_refs": [
+        "Food and Agriculture Organization"
+      ],
+      "related_ids": [
+        "climate-ecosystems-03",
+        "food-01",
+        "food-02",
+        "food-03",
+        "water-02"
+      ]
+    },
+    {
+      "id": "food-05",
+      "title": "Sustainable fertilizer production and use",
+      "field": "Food & Agriculture",
+      "subfield": "Nutrients",
+      "problem": "Supply essential crop nutrients with lower emissions and less water and ecosystem pollution.",
+      "why_it_matters": "Fertilizers support yields but can impose major environmental costs.",
+      "barriers": "Energy-intensive production, nutrient runoff, soil imbalance, and affordability.",
+      "if_unresolved": "Food production remains vulnerable to supply shocks and pollution continues.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "food",
+        "nutrients"
+      ],
+      "source_refs": [
+        "Food and Agriculture Organization"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "food-06",
+      "title": "Pollinator decline",
+      "field": "Food & Agriculture",
+      "subfield": "Biodiversity and agriculture",
+      "problem": "Protect pollinators and the ecological relationships that support food production.",
+      "why_it_matters": "Many crops and wild plants depend partly on animal pollination.",
+      "barriers": "Habitat loss, pesticides, disease, invasive species, and climate pressures.",
+      "if_unresolved": "Crop resilience and ecosystem reproduction may decline.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "food",
+        "biodiversity-and-agriculture"
+      ],
+      "source_refs": [
+        "Food and Agriculture Organization"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "health-01",
+      "title": "Antimicrobial resistance",
+      "field": "Health & Biology",
+      "subfield": "Infectious disease",
+      "problem": "Slow the emergence and spread of pathogens resistant to existing medicines.",
+      "why_it_matters": "Routine infections and medical procedures become harder to treat.",
+      "barriers": "Overuse, poor infection prevention, limited diagnostics, and weak drug development incentives.",
+      "if_unresolved": "Treatable infections become more dangerous and healthcare costs rise.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "health",
+        "infectious-disease"
+      ],
+      "source_refs": [
+        "World Health Organization"
+      ],
+      "related_ids": [
+        "disaster-risk-03",
+        "governance-01",
+        "health-02",
+        "health-06"
+      ]
+    },
+    {
+      "id": "health-02",
+      "title": "Affordable access to essential healthcare",
+      "field": "Health & Biology",
+      "subfield": "Health systems",
+      "problem": "Ensure people can obtain essential preventive, diagnostic, and treatment services without financial hardship.",
+      "why_it_matters": "Healthcare access determines survival, productivity, and dignity.",
+      "barriers": "Workforce shortages, financing, geography, supply chains, and system capacity.",
+      "if_unresolved": "Preventable illness and financial hardship remain widespread.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "health",
+        "health-systems"
+      ],
+      "source_refs": [
+        "World Health Organization"
+      ],
+      "related_ids": [
+        "disaster-risk-03",
+        "governance-01",
+        "health-01",
+        "health-06"
+      ]
+    },
+    {
+      "id": "health-03",
+      "title": "Cancer prevention and effective treatment",
+      "field": "Health & Biology",
+      "subfield": "Oncology",
+      "problem": "Reduce cancer incidence and improve detection, treatment, and survivorship across cancer types.",
+      "why_it_matters": "Cancer remains a major cause of death and disability.",
+      "barriers": "Tumor diversity, late diagnosis, treatment toxicity, resistance, and unequal access.",
+      "if_unresolved": "Avoidable deaths and long-term disability continue.",
+      "risk_level": "critical",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "health",
+        "oncology"
+      ],
+      "source_refs": [
+        "World Health Organization"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "health-04",
+      "title": "Neurodegenerative disease mechanisms and care",
+      "field": "Health & Biology",
+      "subfield": "Neuroscience",
+      "problem": "Understand, prevent, slow, and care for disorders that progressively impair brain function.",
+      "why_it_matters": "These conditions affect independence, families, and health systems.",
+      "barriers": "Complex biology, early diagnosis, disease heterogeneity, and limited treatments.",
+      "if_unresolved": "Growing care burdens and loss of quality of life continue.",
+      "risk_level": "high",
+      "horizon": "long",
+      "status": "ongoing-challenge",
+      "tags": [
+        "health",
+        "neuroscience"
+      ],
+      "source_refs": [
+        "World Health Organization"
+      ],
+      "related_ids": [
+        "energy-01",
+        "materials-industry-02",
+        "space-02",
+        "space-03",
+        "space-04"
+      ]
+    },
+    {
+      "id": "health-05",
+      "title": "Organ shortage and transplant access",
+      "field": "Health & Biology",
+      "subfield": "Transplant medicine",
+      "problem": "Reduce the gap between patients needing organs and safe, timely transplant availability.",
+      "why_it_matters": "Transplants can be life-saving for end-stage organ failure.",
+      "barriers": "Donor availability, compatibility, preservation, rejection, and equitable allocation.",
+      "if_unresolved": "Patients deteriorate or die while waiting for organs.",
+      "risk_level": "critical",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "health",
+        "transplant-medicine"
+      ],
+      "source_refs": [
+        "World Health Organization"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "health-06",
+      "title": "Pandemic preparedness and response",
+      "field": "Health & Biology",
+      "subfield": "Public health",
+      "problem": "Detect emerging outbreaks early and coordinate rapid, equitable responses.",
+      "why_it_matters": "Outbreaks can disrupt health systems, economies, and daily life worldwide.",
+      "barriers": "Surveillance gaps, trust, supply chains, coordination, and unequal capacity.",
+      "if_unresolved": "Local outbreaks can become larger health and societal emergencies.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "health",
+        "public-health"
+      ],
+      "source_refs": [
+        "World Health Organization"
+      ],
+      "related_ids": [
+        "disaster-risk-03",
+        "governance-01",
+        "health-01",
+        "health-02"
+      ]
+    },
+    {
+      "id": "computing-ai-01",
+      "title": "Reliable and controllable advanced AI",
+      "field": "Computing, AI & Information",
+      "subfield": "AI safety",
+      "problem": "Ensure increasingly capable AI systems behave reliably within intended human-defined constraints.",
+      "why_it_matters": "AI may be deployed in high-impact decisions and autonomous workflows.",
+      "barriers": "Specification, evaluation gaps, distribution shift, interpretability, and governance.",
+      "if_unresolved": "Failures may cause harm, undermine trust, or become difficult to reverse.",
+      "risk_level": "critical",
+      "horizon": "long",
+      "status": "ongoing-challenge",
+      "tags": [
+        "computing-ai",
+        "ai-safety"
+      ],
+      "source_refs": [
+        "NIST"
+      ],
+      "related_ids": [
+        "computing-ai-02",
+        "computing-ai-03",
+        "computing-ai-04",
+        "governance-01",
+        "governance-02",
+        "governance-03",
+        "governance-06"
+      ]
+    },
+    {
+      "id": "computing-ai-02",
+      "title": "Cybersecurity of critical infrastructure",
+      "field": "Computing, AI & Information",
+      "subfield": "Cybersecurity",
+      "problem": "Protect essential digital and operational systems from disruption, compromise, and manipulation.",
+      "why_it_matters": "Power, water, healthcare, finance, and transport depend on connected systems.",
+      "barriers": "Legacy technology, human factors, supply chains, and evolving threats.",
+      "if_unresolved": "Cyber incidents can disrupt essential services and cause cascading damage.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "computing-ai",
+        "cybersecurity"
+      ],
+      "source_refs": [
+        "NIST"
+      ],
+      "related_ids": [
+        "computing-ai-01",
+        "computing-ai-03",
+        "computing-ai-04",
+        "governance-02",
+        "governance-03"
+      ]
+    },
+    {
+      "id": "computing-ai-03",
+      "title": "Privacy-preserving data use",
+      "field": "Computing, AI & Information",
+      "subfield": "Data governance",
+      "problem": "Enable useful analysis and services while limiting exposure and misuse of personal data.",
+      "why_it_matters": "Data-driven systems can create value but also enable surveillance and discrimination.",
+      "barriers": "Data linkage, consent, re-identification, incentives, and enforcement.",
+      "if_unresolved": "People lose control over sensitive information and trust erodes.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "computing-ai",
+        "data-governance"
+      ],
+      "source_refs": [
+        "NIST"
+      ],
+      "related_ids": [
+        "computing-ai-01",
+        "computing-ai-02",
+        "computing-ai-04",
+        "governance-02",
+        "governance-03"
+      ]
+    },
+    {
+      "id": "computing-ai-04",
+      "title": "Authenticity and provenance of digital information",
+      "field": "Computing, AI & Information",
+      "subfield": "Information integrity",
+      "problem": "Establish trustworthy ways to assess the origin and alteration history of digital content.",
+      "why_it_matters": "Synthetic media and manipulation can weaken public trust and evidence systems.",
+      "barriers": "Open ecosystems, compromised credentials, platform incentives, and adoption.",
+      "if_unresolved": "Fraud, misinformation, and disputes over authentic evidence increase.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "computing-ai",
+        "information-integrity"
+      ],
+      "source_refs": [
+        "NIST"
+      ],
+      "related_ids": [
+        "computing-ai-01",
+        "computing-ai-02",
+        "computing-ai-03",
+        "governance-02",
+        "governance-03"
+      ]
+    },
+    {
+      "id": "computing-ai-05",
+      "title": "Accessible computing and digital inclusion",
+      "field": "Computing, AI & Information",
+      "subfield": "Digital access",
+      "problem": "Ensure people can access and use essential digital services regardless of disability, income, language, or location.",
+      "why_it_matters": "Digital exclusion increasingly limits participation in society.",
+      "barriers": "Connectivity, affordability, accessibility standards, literacy, and language coverage.",
+      "if_unresolved": "Existing social and economic inequalities deepen.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "computing-ai",
+        "digital-access"
+      ],
+      "source_refs": [
+        "NIST"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "computing-ai-06",
+      "title": "Secure and practical quantum computing",
+      "field": "Computing, AI & Information",
+      "subfield": "Quantum technology",
+      "problem": "Develop fault-tolerant quantum systems and understand where they offer useful advantages.",
+      "why_it_matters": "Quantum technologies may affect science, materials, and cryptography.",
+      "barriers": "Error correction, hardware scaling, control, algorithms, and economic utility.",
+      "if_unresolved": "Potential applications remain inaccessible and cryptographic transition risks may be mishandled.",
+      "risk_level": "medium",
+      "horizon": "long",
+      "status": "ongoing-challenge",
+      "tags": [
+        "computing-ai",
+        "quantum-technology"
+      ],
+      "source_refs": [
+        "NIST"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "materials-industry-01",
+      "title": "Critical mineral supply resilience",
+      "field": "Materials, Manufacturing & Industry",
+      "subfield": "Critical materials",
+      "problem": "Secure responsible and diversified supplies of minerals needed for energy, electronics, and infrastructure.",
+      "why_it_matters": "Supply concentration can constrain major technology transitions.",
+      "barriers": "Geological concentration, permitting, refining capacity, geopolitics, and environmental impacts.",
+      "if_unresolved": "Shortages and price shocks delay essential infrastructure and technology.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "materials-industry",
+        "critical-materials"
+      ],
+      "source_refs": [
+        "International Energy Agency"
+      ],
+      "related_ids": [
+        "climate-ecosystems-01",
+        "energy-02",
+        "energy-03",
+        "energy-04",
+        "energy-05",
+        "materials-industry-03",
+        "materials-industry-04"
+      ]
+    },
+    {
+      "id": "materials-industry-02",
+      "title": "High-performance materials for extreme environments",
+      "field": "Materials, Manufacturing & Industry",
+      "subfield": "Materials science",
+      "problem": "Develop materials that retain required properties under extreme heat, radiation, corrosion, pressure, or fatigue.",
+      "why_it_matters": "Advanced energy, aerospace, and industrial systems depend on material limits.",
+      "barriers": "Testing timescales, manufacturing repeatability, cost, and uncertain degradation.",
+      "if_unresolved": "Systems remain less efficient, less durable, or impossible to deploy safely.",
+      "risk_level": "high",
+      "horizon": "long",
+      "status": "ongoing-challenge",
+      "tags": [
+        "materials-industry",
+        "materials-science"
+      ],
+      "source_refs": [
+        "International Energy Agency"
+      ],
+      "related_ids": [
+        "energy-01",
+        "health-04",
+        "space-02",
+        "space-03",
+        "space-04"
+      ]
+    },
+    {
+      "id": "materials-industry-03",
+      "title": "Circular manufacturing and material recovery",
+      "field": "Materials, Manufacturing & Industry",
+      "subfield": "Circular economy",
+      "problem": "Design products and industrial systems so materials can be recovered and reused at high quality.",
+      "why_it_matters": "Resource extraction and waste create environmental and supply risks.",
+      "barriers": "Complex products, mixed materials, collection systems, economics, and design lock-in.",
+      "if_unresolved": "Valuable materials are lost and extraction pressure grows.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "materials-industry",
+        "circular-economy"
+      ],
+      "source_refs": [
+        "International Energy Agency"
+      ],
+      "related_ids": [
+        "climate-ecosystems-01",
+        "energy-05",
+        "materials-industry-01",
+        "materials-industry-04"
+      ]
+    },
+    {
+      "id": "materials-industry-04",
+      "title": "Low-carbon cement and steel",
+      "field": "Materials, Manufacturing & Industry",
+      "subfield": "Industrial decarbonization",
+      "problem": "Reduce emissions from foundational materials without compromising performance, safety, or affordability.",
+      "why_it_matters": "Construction and infrastructure depend heavily on cement and steel.",
+      "barriers": "Process chemistry, high-temperature heat, capital turnover, and standards.",
+      "if_unresolved": "Large industrial emissions remain difficult to eliminate.",
+      "risk_level": "critical",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "materials-industry",
+        "industrial-decarbonization"
+      ],
+      "source_refs": [
+        "International Energy Agency"
+      ],
+      "related_ids": [
+        "climate-ecosystems-01",
+        "energy-02",
+        "energy-03",
+        "energy-04",
+        "energy-05",
+        "materials-industry-01",
+        "materials-industry-03"
+      ]
+    },
+    {
+      "id": "materials-industry-05",
+      "title": "Reliable semiconductor manufacturing capacity",
+      "field": "Materials, Manufacturing & Industry",
+      "subfield": "Electronics",
+      "problem": "Build resilient, efficient, and geographically diversified semiconductor production ecosystems.",
+      "why_it_matters": "Semiconductors underpin communications, computing, transport, and industry.",
+      "barriers": "Capital intensity, specialized equipment, skills, water, energy, and supply concentration.",
+      "if_unresolved": "Technology supply disruptions affect broad sectors of the economy.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "materials-industry",
+        "electronics"
+      ],
+      "source_refs": [
+        "International Energy Agency"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "materials-industry-06",
+      "title": "Industrial toxic pollution and exposure",
+      "field": "Materials, Manufacturing & Industry",
+      "subfield": "Industrial health",
+      "problem": "Prevent harmful releases and occupational exposure across industrial processes and supply chains.",
+      "why_it_matters": "Pollution can damage health, ecosystems, and local livelihoods.",
+      "barriers": "Monitoring, legacy contamination, enforcement, substitution, and remediation costs.",
+      "if_unresolved": "Long-lived health and environmental damage accumulates.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "materials-industry",
+        "industrial-health"
+      ],
+      "source_refs": [
+        "International Energy Agency"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "climate-ecosystems-01",
+      "title": "Climate change mitigation",
+      "field": "Climate & Ecosystems",
+      "subfield": "Climate",
+      "problem": "Reduce greenhouse gas emissions rapidly enough to limit future warming and associated risks.",
+      "why_it_matters": "Climate change affects ecosystems, infrastructure, food, water, and health.",
+      "barriers": "Energy transition, land use, finance, policy coordination, and technology deployment.",
+      "if_unresolved": "Climate hazards and long-term losses increase with cumulative emissions.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "climate-ecosystems",
+        "climate"
+      ],
+      "source_refs": [
+        "IPCC"
+      ],
+      "related_ids": [
+        "disaster-risk-04",
+        "energy-02",
+        "energy-03",
+        "energy-04",
+        "energy-05",
+        "materials-industry-01",
+        "materials-industry-03",
+        "materials-industry-04",
+        "transport-02",
+        "transport-04",
+        "transport-05",
+        "water-05"
+      ]
+    },
+    {
+      "id": "climate-ecosystems-02",
+      "title": "Climate adaptation for vulnerable communities",
+      "field": "Climate & Ecosystems",
+      "subfield": "Climate resilience",
+      "problem": "Reduce exposure and vulnerability to heat, drought, floods, storms, and other climate impacts.",
+      "why_it_matters": "Some climate impacts are already occurring and adaptation capacity is unequal.",
+      "barriers": "Finance, local data, governance, infrastructure, and uncertainty.",
+      "if_unresolved": "Deaths, displacement, livelihood loss, and inequality increase.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "climate-ecosystems",
+        "climate-resilience"
+      ],
+      "source_refs": [
+        "IPCC"
+      ],
+      "related_ids": [
+        "disaster-risk-04",
+        "food-02",
+        "land-cities-01",
+        "land-cities-03",
+        "land-cities-04",
+        "transport-01",
+        "transport-03",
+        "transport-06",
+        "water-01",
+        "water-02",
+        "water-03",
+        "water-05"
+      ]
+    },
+    {
+      "id": "climate-ecosystems-03",
+      "title": "Biodiversity loss and ecosystem collapse",
+      "field": "Climate & Ecosystems",
+      "subfield": "Biodiversity",
+      "problem": "Prevent species decline and ecosystem degradation while restoring ecological function.",
+      "why_it_matters": "Biodiversity supports food, water, health, resilience, and cultural values.",
+      "barriers": "Habitat conversion, overexploitation, invasive species, pollution, and climate change.",
+      "if_unresolved": "Irreplaceable species and ecosystem functions may be lost.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "climate-ecosystems",
+        "biodiversity"
+      ],
+      "source_refs": [
+        "IPCC"
+      ],
+      "related_ids": [
+        "disaster-risk-04",
+        "food-01",
+        "food-02",
+        "food-03",
+        "food-04",
+        "oceans-01",
+        "oceans-02",
+        "oceans-03",
+        "oceans-04",
+        "water-02",
+        "water-05",
+        "water-06"
+      ]
+    },
+    {
+      "id": "climate-ecosystems-04",
+      "title": "Wildfire risk and landscape resilience",
+      "field": "Climate & Ecosystems",
+      "subfield": "Fire ecology",
+      "problem": "Reduce destructive wildfire impacts while managing landscapes and communities under changing conditions.",
+      "why_it_matters": "Wildfires threaten lives, health, ecosystems, and infrastructure.",
+      "barriers": "Climate conditions, fuel loads, land management, settlement patterns, and response capacity.",
+      "if_unresolved": "Repeated catastrophic fires cause lasting ecological and social damage.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "climate-ecosystems",
+        "fire-ecology"
+      ],
+      "source_refs": [
+        "IPCC"
+      ],
+      "related_ids": [
+        "disaster-risk-04",
+        "water-05"
+      ]
+    },
+    {
+      "id": "climate-ecosystems-05",
+      "title": "Carbon removal verification and permanence",
+      "field": "Climate & Ecosystems",
+      "subfield": "Carbon management",
+      "problem": "Measure and ensure durable net removal of atmospheric carbon without shifting harm elsewhere.",
+      "why_it_matters": "Some pathways to climate goals may require carbon removal alongside emissions cuts.",
+      "barriers": "Measurement, permanence, land competition, energy needs, and governance.",
+      "if_unresolved": "Claims may overstate climate benefits while residual emissions persist.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "climate-ecosystems",
+        "carbon-management"
+      ],
+      "source_refs": [
+        "IPCC"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "climate-ecosystems-06",
+      "title": "Freshwater ecosystem degradation",
+      "field": "Climate & Ecosystems",
+      "subfield": "Freshwater ecology",
+      "problem": "Protect rivers, wetlands, lakes, and the ecological functions they provide.",
+      "why_it_matters": "Freshwater ecosystems support biodiversity, water quality, food, and flood regulation.",
+      "barriers": "Dams, withdrawals, pollution, land conversion, and fragmented governance.",
+      "if_unresolved": "Water quality and ecosystem services deteriorate.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "climate-ecosystems",
+        "freshwater-ecology"
+      ],
+      "source_refs": [
+        "IPCC"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "economics-society-01",
+      "title": "Persistent extreme poverty",
+      "field": "Economics, Work & Society",
+      "subfield": "Development",
+      "problem": "Reduce extreme poverty and improve access to basic capabilities and economic opportunity.",
+      "why_it_matters": "Poverty drives preventable suffering and restricts human potential.",
+      "barriers": "Conflict, weak institutions, exclusion, low productivity, and shocks.",
+      "if_unresolved": "Health, education, and opportunity gaps persist across generations.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "economics-society",
+        "development"
+      ],
+      "source_refs": [
+        "World Bank"
+      ],
+      "related_ids": [
+        "economics-society-02",
+        "economics-society-04",
+        "education-01",
+        "governance-04"
+      ]
+    },
+    {
+      "id": "economics-society-02",
+      "title": "Youth unemployment and skills mismatch",
+      "field": "Economics, Work & Society",
+      "subfield": "Employment",
+      "problem": "Connect education and training to productive, decent work opportunities.",
+      "why_it_matters": "Unemployment harms income, wellbeing, and social stability.",
+      "barriers": "Rapid technological change, regional mismatch, access, and labor-market barriers.",
+      "if_unresolved": "Skills are underused and economic exclusion grows.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "economics-society",
+        "employment"
+      ],
+      "source_refs": [
+        "World Bank"
+      ],
+      "related_ids": [
+        "economics-society-01",
+        "economics-society-04",
+        "education-01",
+        "education-02",
+        "education-03",
+        "education-05",
+        "governance-04"
+      ]
+    },
+    {
+      "id": "economics-society-03",
+      "title": "Income and wealth inequality",
+      "field": "Economics, Work & Society",
+      "subfield": "Distribution",
+      "problem": "Understand and reduce harmful forms of inequality while preserving fair opportunity.",
+      "why_it_matters": "Extreme disparities can undermine social mobility and trust.",
+      "barriers": "Asset concentration, unequal access, policy design, and measurement.",
+      "if_unresolved": "Opportunity and influence become increasingly unequal.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "economics-society",
+        "distribution"
+      ],
+      "source_refs": [
+        "World Bank"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "economics-society-04",
+      "title": "Supply-chain fragility",
+      "field": "Economics, Work & Society",
+      "subfield": "Economic resilience",
+      "problem": "Reduce vulnerability to disruptions in globally interconnected production and logistics.",
+      "why_it_matters": "Essential goods depend on complex cross-border networks.",
+      "barriers": "Concentration, limited visibility, geopolitical shocks, and just-in-time dependencies.",
+      "if_unresolved": "Shortages and price spikes propagate across sectors.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "economics-society",
+        "economic-resilience"
+      ],
+      "source_refs": [
+        "World Bank"
+      ],
+      "related_ids": [
+        "economics-society-01",
+        "economics-society-02",
+        "education-01",
+        "governance-04"
+      ]
+    },
+    {
+      "id": "economics-society-05",
+      "title": "Financial inclusion and responsible credit",
+      "field": "Economics, Work & Society",
+      "subfield": "Financial access",
+      "problem": "Expand safe access to payments, savings, insurance, and fair credit.",
+      "why_it_matters": "Financial exclusion limits resilience and economic participation.",
+      "barriers": "Identity access, infrastructure, affordability, discrimination, and consumer protection.",
+      "if_unresolved": "Households and small enterprises remain vulnerable to shocks.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "economics-society",
+        "financial-access"
+      ],
+      "source_refs": [
+        "World Bank"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "economics-society-06",
+      "title": "Trustworthy institutions and corruption control",
+      "field": "Economics, Work & Society",
+      "subfield": "Governance",
+      "problem": "Improve transparency, accountability, and fair delivery of public institutions.",
+      "why_it_matters": "Institutional quality shapes public services, investment, and social trust.",
+      "barriers": "Power concentration, weak oversight, incentives, and limited civic access.",
+      "if_unresolved": "Resources are misallocated and trust in public systems erodes.",
+      "risk_level": "critical",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "economics-society",
+        "governance"
+      ],
+      "source_refs": [
+        "World Bank"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "transport-01",
+      "title": "Road deaths and serious injuries",
+      "field": "Transportation & Logistics",
+      "subfield": "Road safety",
+      "problem": "Prevent deaths and life-changing injuries across road transport systems.",
+      "why_it_matters": "Road crashes impose severe human, social, and economic costs.",
+      "barriers": "Vehicle design, speed, infrastructure, enforcement, and human behavior.",
+      "if_unresolved": "Avoidable deaths, disability, and family hardship continue.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "transport",
+        "road-safety"
+      ],
+      "source_refs": [
+        "International Transport Forum"
+      ],
+      "related_ids": [
+        "climate-ecosystems-02",
+        "land-cities-01",
+        "land-cities-04",
+        "transport-03",
+        "transport-06"
+      ]
+    },
+    {
+      "id": "transport-02",
+      "title": "Low-emission aviation",
+      "field": "Transportation & Logistics",
+      "subfield": "Aviation",
+      "problem": "Reduce aviation's climate impact while maintaining safe and accessible air transport.",
+      "why_it_matters": "Aviation is difficult to decarbonize because of energy density and fleet lifetimes.",
+      "barriers": "Sustainable fuels, aircraft design, operations, cost, and infrastructure.",
+      "if_unresolved": "Aviation emissions remain difficult to reduce at scale.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "transport",
+        "aviation"
+      ],
+      "source_refs": [
+        "International Transport Forum"
+      ],
+      "related_ids": [
+        "climate-ecosystems-01",
+        "energy-03",
+        "transport-04",
+        "transport-05"
+      ]
+    },
+    {
+      "id": "transport-03",
+      "title": "Affordable and reliable rural connectivity",
+      "field": "Transportation & Logistics",
+      "subfield": "Rural mobility",
+      "problem": "Provide dependable transport links between rural communities and essential services.",
+      "why_it_matters": "Isolation limits access to healthcare, education, markets, and employment.",
+      "barriers": "Low population density, funding, terrain, and maintenance.",
+      "if_unresolved": "Rural opportunity gaps and service access barriers persist.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "transport",
+        "rural-mobility"
+      ],
+      "source_refs": [
+        "International Transport Forum"
+      ],
+      "related_ids": [
+        "climate-ecosystems-02",
+        "land-cities-01",
+        "land-cities-04",
+        "transport-01",
+        "transport-06"
+      ]
+    },
+    {
+      "id": "transport-04",
+      "title": "Freight and last-mile logistics emissions",
+      "field": "Transportation & Logistics",
+      "subfield": "Freight",
+      "problem": "Reduce the environmental and congestion impacts of moving goods.",
+      "why_it_matters": "Freight supports economies but generates emissions and infrastructure demand.",
+      "barriers": "Vehicle technology, routing, modal shift, warehouses, and delivery patterns.",
+      "if_unresolved": "Urban pollution and transport emissions remain high.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "transport",
+        "freight"
+      ],
+      "source_refs": [
+        "International Transport Forum"
+      ],
+      "related_ids": [
+        "climate-ecosystems-01",
+        "energy-03",
+        "transport-02",
+        "transport-05"
+      ]
+    },
+    {
+      "id": "transport-05",
+      "title": "Maritime decarbonization and safety",
+      "field": "Transportation & Logistics",
+      "subfield": "Shipping",
+      "problem": "Reduce shipping emissions and risks while maintaining reliable global trade.",
+      "why_it_matters": "Most global trade by volume moves by sea.",
+      "barriers": "Fuel transition, ports, vessel lifetimes, safety, and international coordination.",
+      "if_unresolved": "Trade remains exposed to emissions and maritime hazards.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "transport",
+        "shipping"
+      ],
+      "source_refs": [
+        "International Transport Forum"
+      ],
+      "related_ids": [
+        "climate-ecosystems-01",
+        "energy-03",
+        "transport-02",
+        "transport-04"
+      ]
+    },
+    {
+      "id": "transport-06",
+      "title": "Resilient transport networks",
+      "field": "Transportation & Logistics",
+      "subfield": "Transport resilience",
+      "problem": "Keep transport networks functional through extreme weather, disasters, and disruptions.",
+      "why_it_matters": "Transport failures isolate communities and interrupt supply chains.",
+      "barriers": "Network dependencies, aging infrastructure, hazard exposure, and redundancy costs.",
+      "if_unresolved": "Disruptions cascade into emergency response and economic losses.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "transport",
+        "transport-resilience"
+      ],
+      "source_refs": [
+        "International Transport Forum"
+      ],
+      "related_ids": [
+        "climate-ecosystems-02",
+        "land-cities-01",
+        "land-cities-04",
+        "transport-01",
+        "transport-03"
+      ]
+    },
+    {
+      "id": "fundamental-science-01",
+      "title": "Nature of dark matter",
+      "field": "Fundamental Science & Mathematics",
+      "subfield": "Cosmology",
+      "problem": "Determine the physical nature of the unseen matter inferred from gravitational evidence.",
+      "why_it_matters": "It is central to understanding cosmic structure and the universe's composition.",
+      "barriers": "Weak signals, competing models, detector limits, and astrophysical uncertainties.",
+      "if_unresolved": "A major component of the universe remains unexplained.",
+      "risk_level": "medium",
+      "horizon": "long",
+      "status": "ongoing-challenge",
+      "tags": [
+        "fundamental-science",
+        "cosmology"
+      ],
+      "source_refs": [
+        "National Science Foundation"
+      ],
+      "related_ids": [
+        "fundamental-science-02",
+        "fundamental-science-03",
+        "fundamental-science-04",
+        "space-05"
+      ]
+    },
+    {
+      "id": "fundamental-science-02",
+      "title": "Nature of dark energy",
+      "field": "Fundamental Science & Mathematics",
+      "subfield": "Cosmology",
+      "problem": "Explain the observed accelerated expansion of the universe.",
+      "why_it_matters": "It shapes the long-term evolution and geometry of the cosmos.",
+      "barriers": "Measurement precision, model degeneracy, and unknown fundamental physics.",
+      "if_unresolved": "The dominant driver of cosmic acceleration remains unexplained.",
+      "risk_level": "medium",
+      "horizon": "long",
+      "status": "ongoing-challenge",
+      "tags": [
+        "fundamental-science",
+        "cosmology"
+      ],
+      "source_refs": [
+        "National Science Foundation"
+      ],
+      "related_ids": [
+        "fundamental-science-01",
+        "fundamental-science-03",
+        "fundamental-science-04",
+        "space-05"
+      ]
+    },
+    {
+      "id": "fundamental-science-03",
+      "title": "Quantum gravity",
+      "field": "Fundamental Science & Mathematics",
+      "subfield": "Fundamental physics",
+      "problem": "Develop a consistent account of gravity in regimes where quantum effects matter.",
+      "why_it_matters": "A unified framework may clarify black holes and the early universe.",
+      "barriers": "Lack of direct experimental access, mathematical complexity, and competing theories.",
+      "if_unresolved": "Fundamental physical descriptions remain incomplete.",
+      "risk_level": "medium",
+      "horizon": "long",
+      "status": "ongoing-challenge",
+      "tags": [
+        "fundamental-science",
+        "fundamental-physics"
+      ],
+      "source_refs": [
+        "National Science Foundation"
+      ],
+      "related_ids": [
+        "fundamental-science-01",
+        "fundamental-science-02",
+        "fundamental-science-04",
+        "space-05"
+      ]
+    },
+    {
+      "id": "fundamental-science-04",
+      "title": "Origin of life",
+      "field": "Fundamental Science & Mathematics",
+      "subfield": "Origins research",
+      "problem": "Explain how non-living chemistry gave rise to evolving biological systems.",
+      "why_it_matters": "It addresses a foundational question about life on Earth and elsewhere.",
+      "barriers": "Historical evidence gaps, complex chemistry, and multiple plausible pathways.",
+      "if_unresolved": "A major transition in Earth's history remains poorly understood.",
+      "risk_level": "medium",
+      "horizon": "long",
+      "status": "ongoing-challenge",
+      "tags": [
+        "fundamental-science",
+        "origins-research"
+      ],
+      "source_refs": [
+        "National Science Foundation"
+      ],
+      "related_ids": [
+        "fundamental-science-01",
+        "fundamental-science-02",
+        "fundamental-science-03",
+        "space-05"
+      ]
+    },
+    {
+      "id": "fundamental-science-05",
+      "title": "Mechanisms of consciousness",
+      "field": "Fundamental Science & Mathematics",
+      "subfield": "Neuroscience and philosophy",
+      "problem": "Understand how subjective experience relates to brain processes and information processing.",
+      "why_it_matters": "It has implications for neuroscience, medicine, ethics, and AI debates.",
+      "barriers": "Definitions, measurement, explanatory gaps, and interdisciplinary disagreement.",
+      "if_unresolved": "Important questions about experience and cognition remain unresolved.",
+      "risk_level": "medium",
+      "horizon": "long",
+      "status": "ongoing-challenge",
+      "tags": [
+        "fundamental-science",
+        "neuroscience-and-philosophy"
+      ],
+      "source_refs": [
+        "National Science Foundation"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "fundamental-science-06",
+      "title": "Unifying mathematical structures across disciplines",
+      "field": "Fundamental Science & Mathematics",
+      "subfield": "Mathematics",
+      "problem": "Discover rigorous frameworks that connect apparently separate mathematical and scientific phenomena.",
+      "why_it_matters": "New connections can create tools and explanations across fields.",
+      "barriers": "High abstraction, proof complexity, and gaps between theory and experiment.",
+      "if_unresolved": "Potentially powerful conceptual tools remain undiscovered.",
+      "risk_level": "low",
+      "horizon": "long",
+      "status": "ongoing-challenge",
+      "tags": [
+        "fundamental-science",
+        "mathematics"
+      ],
+      "source_refs": [
+        "National Science Foundation"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "oceans-01",
+      "title": "Ocean ecosystem degradation",
+      "field": "Oceans & Marine Systems",
+      "subfield": "Marine ecosystems",
+      "problem": "Protect marine habitats and ecological processes from cumulative human pressures.",
+      "why_it_matters": "Oceans support biodiversity, climate regulation, food, and livelihoods.",
+      "barriers": "Overfishing, warming, acidification, pollution, and governance gaps.",
+      "if_unresolved": "Marine ecosystem functions and coastal livelihoods decline.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "oceans",
+        "marine-ecosystems"
+      ],
+      "source_refs": [
+        "UNESCO Intergovernmental Oceanographic Commission"
+      ],
+      "related_ids": [
+        "climate-ecosystems-03",
+        "oceans-02",
+        "oceans-03",
+        "oceans-04",
+        "water-06"
+      ]
+    },
+    {
+      "id": "oceans-02",
+      "title": "Sustainable fisheries",
+      "field": "Oceans & Marine Systems",
+      "subfield": "Fisheries",
+      "problem": "Maintain fish populations and fishing livelihoods within ecological limits.",
+      "why_it_matters": "Fisheries support food security, jobs, and coastal communities.",
+      "barriers": "Illegal fishing, weak monitoring, subsidies, demand, and changing ecosystems.",
+      "if_unresolved": "Fish stocks collapse and communities lose livelihoods.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "oceans",
+        "fisheries"
+      ],
+      "source_refs": [
+        "UNESCO Intergovernmental Oceanographic Commission"
+      ],
+      "related_ids": [
+        "climate-ecosystems-03",
+        "oceans-01",
+        "oceans-03",
+        "oceans-04",
+        "water-06"
+      ]
+    },
+    {
+      "id": "oceans-03",
+      "title": "Ocean acidification impacts",
+      "field": "Oceans & Marine Systems",
+      "subfield": "Ocean chemistry",
+      "problem": "Understand and reduce harm from changing ocean chemistry to marine organisms and ecosystems.",
+      "why_it_matters": "Acidification can affect organisms that build shells and reefs and alter food webs.",
+      "barriers": "Global emissions, local variability, ecosystem complexity, and long-term monitoring.",
+      "if_unresolved": "Marine species and ecosystem services face increasing stress.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "oceans",
+        "ocean-chemistry"
+      ],
+      "source_refs": [
+        "UNESCO Intergovernmental Oceanographic Commission"
+      ],
+      "related_ids": [
+        "climate-ecosystems-03",
+        "oceans-01",
+        "oceans-02",
+        "oceans-04",
+        "water-06"
+      ]
+    },
+    {
+      "id": "oceans-04",
+      "title": "Coastal erosion and sea-level rise",
+      "field": "Oceans & Marine Systems",
+      "subfield": "Coastal resilience",
+      "problem": "Protect communities and ecosystems from shoreline retreat, flooding, and saltwater intrusion.",
+      "why_it_matters": "Coastal regions concentrate people, infrastructure, and economic activity.",
+      "barriers": "Land subsidence, sediment disruption, sea-level rise, and adaptation trade-offs.",
+      "if_unresolved": "Communities face displacement, infrastructure loss, and ecosystem damage.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "oceans",
+        "coastal-resilience"
+      ],
+      "source_refs": [
+        "UNESCO Intergovernmental Oceanographic Commission"
+      ],
+      "related_ids": [
+        "climate-ecosystems-03",
+        "oceans-01",
+        "oceans-02",
+        "oceans-03",
+        "water-06"
+      ]
+    },
+    {
+      "id": "oceans-05",
+      "title": "Deep-sea ecosystem knowledge and protection",
+      "field": "Oceans & Marine Systems",
+      "subfield": "Deep ocean",
+      "problem": "Understand deep-sea ecosystems and manage human activities under scientific uncertainty.",
+      "why_it_matters": "Deep oceans contain poorly understood biodiversity and resources.",
+      "barriers": "Limited observation, slow ecosystem recovery, and governance gaps.",
+      "if_unresolved": "Irreversible damage may occur before impacts are understood.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "oceans",
+        "deep-ocean"
+      ],
+      "source_refs": [
+        "UNESCO Intergovernmental Oceanographic Commission"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "oceans-06",
+      "title": "Marine heatwave prediction and response",
+      "field": "Oceans & Marine Systems",
+      "subfield": "Ocean climate",
+      "problem": "Improve prediction and preparedness for marine heatwaves and their ecosystem impacts.",
+      "why_it_matters": "Marine heatwaves can disrupt fisheries, reefs, and coastal economies.",
+      "barriers": "Complex ocean-atmosphere dynamics, local forecasts, and response options.",
+      "if_unresolved": "Ecological and economic losses may occur with limited warning.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "oceans",
+        "ocean-climate"
+      ],
+      "source_refs": [
+        "UNESCO Intergovernmental Oceanographic Commission"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "governance-01",
+      "title": "International coordination on shared global risks",
+      "field": "Governance, Law & Collective Action",
+      "subfield": "Global governance",
+      "problem": "Create effective cooperation for risks that cross borders and jurisdictions.",
+      "why_it_matters": "Climate, pandemics, cyber threats, and weapons risks cannot be managed by one country alone.",
+      "barriers": "Conflicting incentives, trust, enforcement, and unequal capacity.",
+      "if_unresolved": "Collective-action failures leave global risks unmanaged.",
+      "risk_level": "critical",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "governance",
+        "global-governance"
+      ],
+      "source_refs": [
+        "United Nations"
+      ],
+      "related_ids": [
+        "computing-ai-01",
+        "disaster-risk-03",
+        "governance-02",
+        "governance-03",
+        "governance-06",
+        "health-01",
+        "health-02",
+        "health-06"
+      ]
+    },
+    {
+      "id": "governance-02",
+      "title": "Responsible governance of emerging technologies",
+      "field": "Governance, Law & Collective Action",
+      "subfield": "Technology policy",
+      "problem": "Develop adaptable oversight for technologies whose impacts may outpace existing laws.",
+      "why_it_matters": "Technology can create benefits and risks faster than institutions adapt.",
+      "barriers": "Regulatory capacity, uncertainty, industry concentration, and cross-border differences.",
+      "if_unresolved": "Harmful deployments may scale before safeguards mature.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "governance",
+        "technology-policy"
+      ],
+      "source_refs": [
+        "United Nations"
+      ],
+      "related_ids": [
+        "computing-ai-01",
+        "computing-ai-02",
+        "computing-ai-03",
+        "computing-ai-04",
+        "governance-01",
+        "governance-03",
+        "governance-06"
+      ]
+    },
+    {
+      "id": "governance-03",
+      "title": "Disaster displacement and planned relocation",
+      "field": "Governance, Law & Collective Action",
+      "subfield": "Human mobility",
+      "problem": "Protect people forced to move by disasters, environmental change, or uninhabitable conditions.",
+      "why_it_matters": "Displacement affects safety, rights, livelihoods, and cultural continuity.",
+      "barriers": "Legal status, land rights, finance, host capacity, and community consent.",
+      "if_unresolved": "People face prolonged insecurity and loss of homes and livelihoods.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "governance",
+        "human-mobility"
+      ],
+      "source_refs": [
+        "United Nations"
+      ],
+      "related_ids": [
+        "computing-ai-01",
+        "computing-ai-02",
+        "computing-ai-03",
+        "computing-ai-04",
+        "governance-01",
+        "governance-02",
+        "governance-06"
+      ]
+    },
+    {
+      "id": "governance-04",
+      "title": "Equitable access to justice",
+      "field": "Governance, Law & Collective Action",
+      "subfield": "Rule of law",
+      "problem": "Ensure people can resolve disputes and protect rights regardless of income or status.",
+      "why_it_matters": "Justice systems underpin safety, accountability, and trust.",
+      "barriers": "Cost, delay, language, discrimination, legal capacity, and access to representation.",
+      "if_unresolved": "Rights remain inaccessible and disputes deepen.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "governance",
+        "rule-of-law"
+      ],
+      "source_refs": [
+        "United Nations"
+      ],
+      "related_ids": [
+        "economics-society-01",
+        "economics-society-02",
+        "economics-society-04",
+        "education-01"
+      ]
+    },
+    {
+      "id": "governance-05",
+      "title": "Reliable public data and statistical capacity",
+      "field": "Governance, Law & Collective Action",
+      "subfield": "Public information",
+      "problem": "Improve the availability, quality, and comparability of data needed for public decisions.",
+      "why_it_matters": "Poor data leads to poor allocation and weak accountability.",
+      "barriers": "Underfunded statistical systems, fragmented standards, privacy, and political incentives.",
+      "if_unresolved": "Problems remain invisible and interventions cannot be evaluated.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "governance",
+        "public-information"
+      ],
+      "source_refs": [
+        "United Nations"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "governance-06",
+      "title": "Long-term stewardship across generations",
+      "field": "Governance, Law & Collective Action",
+      "subfield": "Intergenerational policy",
+      "problem": "Account for long-term consequences when making decisions with persistent or irreversible effects.",
+      "why_it_matters": "Current choices shape future environmental, technological, and fiscal conditions.",
+      "barriers": "Short political cycles, discounting, uncertainty, and representation of future interests.",
+      "if_unresolved": "Long-lived risks and costs are shifted to future generations.",
+      "risk_level": "high",
+      "horizon": "long",
+      "status": "ongoing-challenge",
+      "tags": [
+        "governance",
+        "intergenerational-policy"
+      ],
+      "source_refs": [
+        "United Nations"
+      ],
+      "related_ids": [
+        "computing-ai-01",
+        "governance-01",
+        "governance-02",
+        "governance-03"
+      ]
+    },
+    {
+      "id": "education-01",
+      "title": "Foundational literacy and numeracy for all",
+      "field": "Education, Knowledge & Human Potential",
+      "subfield": "Basic education",
+      "problem": "Ensure every learner gains foundational reading, writing, and numeracy capabilities.",
+      "why_it_matters": "These skills enable further learning and participation in society.",
+      "barriers": "Poverty, language, teacher support, access, disability inclusion, and conflict.",
+      "if_unresolved": "Learners face lifelong barriers to education and work.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "education",
+        "basic-education"
+      ],
+      "source_refs": [
+        "UNESCO"
+      ],
+      "related_ids": [
+        "economics-society-01",
+        "economics-society-02",
+        "economics-society-04",
+        "education-02",
+        "education-03",
+        "education-05",
+        "governance-04"
+      ]
+    },
+    {
+      "id": "education-02",
+      "title": "Education quality and teacher support",
+      "field": "Education, Knowledge & Human Potential",
+      "subfield": "Learning systems",
+      "problem": "Provide effective teaching, relevant curricula, and sustained professional support.",
+      "why_it_matters": "Attendance alone does not guarantee meaningful learning.",
+      "barriers": "Teacher shortages, resources, class size, training, and assessment quality.",
+      "if_unresolved": "Learning gaps persist despite school participation.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "education",
+        "learning-systems"
+      ],
+      "source_refs": [
+        "UNESCO"
+      ],
+      "related_ids": [
+        "economics-society-02",
+        "education-01",
+        "education-03",
+        "education-05"
+      ]
+    },
+    {
+      "id": "education-03",
+      "title": "Scientific literacy and public reasoning",
+      "field": "Education, Knowledge & Human Potential",
+      "subfield": "Science communication",
+      "problem": "Help people evaluate evidence, uncertainty, risk, and scientific claims.",
+      "why_it_matters": "Public decisions increasingly depend on interpreting complex evidence.",
+      "barriers": "Misinformation, unequal education, trust, and communication barriers.",
+      "if_unresolved": "Poor decisions and distrust spread in high-impact domains.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "education",
+        "science-communication"
+      ],
+      "source_refs": [
+        "UNESCO"
+      ],
+      "related_ids": [
+        "economics-society-02",
+        "education-01",
+        "education-02",
+        "education-05"
+      ]
+    },
+    {
+      "id": "education-04",
+      "title": "Preservation of languages and cultural knowledge",
+      "field": "Education, Knowledge & Human Potential",
+      "subfield": "Cultural heritage",
+      "problem": "Document and sustain endangered languages and knowledge traditions with community leadership.",
+      "why_it_matters": "Language loss can erase unique knowledge and cultural identity.",
+      "barriers": "Intergenerational transmission, digital support, policy, and community resources.",
+      "if_unresolved": "Knowledge systems and cultural heritage may disappear permanently.",
+      "risk_level": "medium",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "education",
+        "cultural-heritage"
+      ],
+      "source_refs": [
+        "UNESCO"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "education-05",
+      "title": "Lifelong reskilling during technological change",
+      "field": "Education, Knowledge & Human Potential",
+      "subfield": "Workforce learning",
+      "problem": "Make high-quality reskilling accessible as work and technology change.",
+      "why_it_matters": "Workers need pathways to adapt without being excluded from economic opportunity.",
+      "barriers": "Time, affordability, credential quality, employer incentives, and access.",
+      "if_unresolved": "Workers and regions face persistent displacement and skills gaps.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "education",
+        "workforce-learning"
+      ],
+      "source_refs": [
+        "UNESCO"
+      ],
+      "related_ids": [
+        "economics-society-02",
+        "education-01",
+        "education-02",
+        "education-03"
+      ]
+    },
+    {
+      "id": "education-06",
+      "title": "Accessible learning for people with disabilities",
+      "field": "Education, Knowledge & Human Potential",
+      "subfield": "Inclusive education",
+      "problem": "Ensure learning environments, materials, and assessments are accessible to diverse learners.",
+      "why_it_matters": "Education access is a right and supports independence and participation.",
+      "barriers": "Assistive technology, teacher preparation, infrastructure, and inclusive design.",
+      "if_unresolved": "Learners are excluded and opportunity gaps widen.",
+      "risk_level": "high",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "education",
+        "inclusive-education"
+      ],
+      "source_refs": [
+        "UNESCO"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "disaster-risk-01",
+      "title": "Earthquake-resistant buildings and lifelines",
+      "field": "Disaster Risk & Human Security",
+      "subfield": "Seismic risk",
+      "problem": "Reduce collapse and cascading infrastructure failure during earthquakes.",
+      "why_it_matters": "Earthquakes can cause sudden mass casualties and long-term disruption.",
+      "barriers": "Retrofitting costs, informal construction, code enforcement, and uncertainty.",
+      "if_unresolved": "Buildings and essential services remain vulnerable to preventable failure.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "disaster-risk",
+        "seismic-risk"
+      ],
+      "source_refs": [
+        "UN Office for Disaster Risk Reduction"
+      ],
+      "related_ids": [
+        "disaster-risk-02",
+        "disaster-risk-03",
+        "disaster-risk-04",
+        "land-cities-06"
+      ]
+    },
+    {
+      "id": "disaster-risk-02",
+      "title": "Early warning for extreme hazards",
+      "field": "Disaster Risk & Human Security",
+      "subfield": "Early warning",
+      "problem": "Deliver timely, trusted warnings that enable people to act before hazards strike.",
+      "why_it_matters": "Warnings can reduce deaths and damage when they reach exposed communities.",
+      "barriers": "Observation gaps, communication access, trust, and last-mile response.",
+      "if_unresolved": "People remain exposed without time to prepare or evacuate.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "disaster-risk",
+        "early-warning"
+      ],
+      "source_refs": [
+        "UN Office for Disaster Risk Reduction"
+      ],
+      "related_ids": [
+        "disaster-risk-01",
+        "disaster-risk-03",
+        "disaster-risk-04",
+        "land-cities-06"
+      ]
+    },
+    {
+      "id": "disaster-risk-03",
+      "title": "Emergency response logistics",
+      "field": "Disaster Risk & Human Security",
+      "subfield": "Humanitarian operations",
+      "problem": "Move people, supplies, medical care, and information rapidly during crises.",
+      "why_it_matters": "Response delays can turn disasters into larger humanitarian emergencies.",
+      "barriers": "Damaged infrastructure, coordination, data, access, and supply constraints.",
+      "if_unresolved": "Preventable suffering and mortality increase after disasters.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "disaster-risk",
+        "humanitarian-operations"
+      ],
+      "source_refs": [
+        "UN Office for Disaster Risk Reduction"
+      ],
+      "related_ids": [
+        "disaster-risk-01",
+        "disaster-risk-02",
+        "disaster-risk-04",
+        "governance-01",
+        "health-01",
+        "health-02",
+        "health-06",
+        "land-cities-06"
+      ]
+    },
+    {
+      "id": "disaster-risk-04",
+      "title": "Heat-health protection",
+      "field": "Disaster Risk & Human Security",
+      "subfield": "Public health resilience",
+      "problem": "Protect people from dangerous heat through warning, urban design, healthcare, and workplace safeguards.",
+      "why_it_matters": "Extreme heat affects health, productivity, and infrastructure.",
+      "barriers": "Urban heat islands, housing quality, worker exposure, and unequal access to cooling.",
+      "if_unresolved": "Heat illness and deaths rise, especially among vulnerable groups.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "disaster-risk",
+        "public-health-resilience"
+      ],
+      "source_refs": [
+        "UN Office for Disaster Risk Reduction"
+      ],
+      "related_ids": [
+        "climate-ecosystems-01",
+        "climate-ecosystems-02",
+        "climate-ecosystems-03",
+        "climate-ecosystems-04",
+        "disaster-risk-01",
+        "disaster-risk-02",
+        "disaster-risk-03",
+        "land-cities-06",
+        "water-05"
+      ]
+    },
+    {
+      "id": "disaster-risk-05",
+      "title": "Nuclear and radiological emergency preparedness",
+      "field": "Disaster Risk & Human Security",
+      "subfield": "Radiological safety",
+      "problem": "Prepare institutions and communities to prevent and respond to radiological emergencies.",
+      "why_it_matters": "Rare events can require complex, long-duration protective actions.",
+      "barriers": "Detection, communication, coordination, specialized expertise, and public trust.",
+      "if_unresolved": "Exposure, panic, and long-term disruption may be worsened by poor preparedness.",
+      "risk_level": "high",
+      "horizon": "medium",
+      "status": "ongoing-challenge",
+      "tags": [
+        "disaster-risk",
+        "radiological-safety"
+      ],
+      "source_refs": [
+        "UN Office for Disaster Risk Reduction"
+      ],
+      "related_ids": []
+    },
+    {
+      "id": "disaster-risk-06",
+      "title": "Conflict prevention and civilian protection",
+      "field": "Disaster Risk & Human Security",
+      "subfield": "Human security",
+      "problem": "Reduce armed conflict and protect civilians when violence occurs.",
+      "why_it_matters": "Conflict causes death, displacement, infrastructure destruction, and long-term trauma.",
+      "barriers": "Political incentives, arms flows, grievances, weak institutions, and external actors.",
+      "if_unresolved": "Humanitarian crises and regional instability persist or spread.",
+      "risk_level": "critical",
+      "horizon": "near",
+      "status": "ongoing-challenge",
+      "tags": [
+        "disaster-risk",
+        "human-security"
+      ],
+      "source_refs": [
+        "UN Office for Disaster Risk Reduction"
+      ],
+      "related_ids": []
     }
   ]
 }
