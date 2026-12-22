@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "problems": [
+    {
+      "id": "two-sum",
+      "title": "Two Sum",
+      "topic": "Arrays and Hashing",
+      "difficulty": "easy",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/two-sum/",
+      "tags": ["array", "hash-map", "complement"],
+      "summary": "Find two indices whose values add to a target; a canonical hash-map lookup pattern."
+    },
+    {
+      "id": "product-of-array-except-self",
+      "title": "Product of Array Except Self",
+      "topic": "Arrays and Hashing",
+      "difficulty": "medium",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/product-of-array-except-self/",
+      "tags": ["array", "prefix-product", "suffix-product"],
+      "summary": "Combine prefix and suffix products without division."
+    },
+    {
+      "id": "search-in-rotated-sorted-array",
+      "title": "Search in Rotated Sorted Array",
+      "topic": "Binary Search",
+      "difficulty": "medium",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+      "tags": ["binary-search", "sorted-array", "invariant"],
+      "summary": "Use the sorted half to maintain a logarithmic search."
+    },
+    {
+      "id": "number-of-islands",
+      "title": "Number of Islands",
+      "topic": "Graphs",
+      "difficulty": "medium",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/number-of-islands/",
+      "tags": ["graph", "grid", "dfs", "bfs", "connected-components"],
+      "summary": "Count connected components in a grid using traversal."
+    },
+    {
+      "id": "climbing-stairs",
+      "title": "Climbing Stairs",
+      "topic": "Dynamic Programming",
+      "difficulty": "easy",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/climbing-stairs/",
+      "tags": ["dynamic-programming", "recurrence", "fibonacci"],
+      "summary": "Derive a one-dimensional recurrence from the final step."
+    },
+    {
+      "id": "sieve-of-eratosthenes",
+      "title": "Sieve of Eratosthenes",
+      "topic": "Mathematics",
+      "difficulty": "medium",
+      "source": "CP-Algorithms",
+      "url": "https://cp-algorithms.com/algebra/sieve-of-eratosthenes.html",
+      "tags": ["number-theory", "prime-numbers", "sieve"],
+      "summary": "Precompute primes up to a bound by marking composite multiples."
+    }
+  ]
+}
