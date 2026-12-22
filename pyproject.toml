@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "problem-solver"
+version = "0.1.0"
+description = "A searchable catalog of DSA, algorithms, mathematical reasoning, and competitive programming problems."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "Gitcoder12" }]
+dependencies = []
+
+[project.scripts]
+problem-solver = "problem_solver.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["problem_solver*"]
+
+[tool.setuptools.package-data]
+problem_solver = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
