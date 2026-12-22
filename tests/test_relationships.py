@@ -84,7 +84,7 @@ class RelationshipGraphTests(unittest.TestCase):
         graph["clusters"] = list(self.graph["clusters"]) + [{
             "id": "bad-cluster",
             "title": "Malformed cluster",
-            "problem_ids": [[]],
+            "problem_ids": [[], "space-01"],
         }]
         errors = validate_relationships(graph, self.known_ids)
         self.assertTrue(any("invalid relationship_type" in error for error in errors))
