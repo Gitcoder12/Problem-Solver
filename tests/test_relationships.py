@@ -1,0 +1,46 @@
+import unittest
+
+from problem_solver.catalog import load_catalog
+from problem_solver.relationships import load_relationships, validate_relationships
+
+
+class RelationshipGraphTests(unittest.TestCase):
+    def setUp(self):
+        self.problems = load_catalog()
+        self.graph = load_relationships()
+        self.known_ids = {problem.id for problem in self.problems}
+
+    def test_graph_has_typed_edges_and_clusters(self):
+        self.assertGreaterEqual(len(self.graph["edges"]), 150)
+        self.assertGreaterEqual(len(self.graph["clusters"]), 10)
+        self.assertEqual(
+            {edge["relationship_type"] for edge in self.graph["edges"]},
+            {"co-investigation"},
+        )
+
+    def test_every_edge_resolves_and_has_rationale(self):
+        self.assertEqual(validate_relationships(self.graph, self.known_ids), [])
+
+    def test_edges_are_unique_and_non_reflexive(self):
+        pairs = [(edge["source"], edge["target"]) for edge in self.graph["edges"]]
+        self.assertEqual(len(pairs), len(set(tuple(sorted(pair)) for pair in pairs)))
+        self.assertTrue(all(source != target for source, target in pairs))
+
+    def test_unknown_problem_is_rejected(self):
+        graph = dict(self.graph)
+        graph["edges"] = list(self.graph["edges"]) + [{
+            "source": "not-a-problem",
+            "target": "space-01",
+            "relationship_type": "co-investigation",
+            "direction": "undirected",
+            "rationale": "test",
+        }]
+        self.assertTrue(any("unknown source" in error for error in validate_relationships(graph, self.known_ids)))
+
+    def test_connections_are_solution_free(self):
+        self.assertNotIn("solution", self.graph["description"].casefold())
+        self.assertTrue(all("rationale" in edge for edge in self.graph["edges"]))
+
+
+if __name__ == "__main__":
+    unittest.main()
