@@ -30,4 +30,4 @@ jobs:
       - name: Smoke-test CLI
         run: |
           problem-solver list
-          problem-solver search graph
+          problem-solver search "fusion energy"
