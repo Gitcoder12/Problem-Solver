@@ -48,7 +48,7 @@ def validate_relationships(payload: dict[str, Any], known_ids: set[str]) -> list
         if source == target:
             errors.append(f"{label}: self-relationships are not allowed.")
         kind = edge.get("relationship_type")
-        if kind not in RELATIONSHIP_TYPES:
+        if not isinstance(kind, str) or kind not in RELATIONSHIP_TYPES:
             errors.append(f"{label}: invalid relationship_type {kind!r}.")
         if edge.get("direction") not in {"directed", "undirected"}:
             errors.append(f"{label}: direction must be directed or undirected.")
@@ -73,11 +73,13 @@ def validate_relationships(payload: dict[str, Any], known_ids: set[str]) -> list
             errors.append(f"{label}: duplicate cluster id {cluster_id!r}.")
         else:
             seen_clusters.add(cluster_id)
+        if not isinstance(cluster.get("title"), str) or not cluster["title"].strip():
+            errors.append(f"{label}: title is required.")
         ids = cluster.get("problem_ids")
         if not isinstance(ids, list) or not ids:
             errors.append(f"{label}: problem_ids must be a non-empty array.")
             continue
         for problem_id in ids:
-            if problem_id not in known_ids:
+            if not isinstance(problem_id, str) or problem_id not in known_ids:
                 errors.append(f"{label}: unknown problem id {problem_id!r}.")
     return errors
