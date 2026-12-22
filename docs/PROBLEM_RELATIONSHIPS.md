@@ -2,15 +2,30 @@
 
 Problem-Solver maps the problem space; it does not prescribe answers.
 
-## Relationship types
+## Relationship graph
+
+`catalog/relationships.json` is the canonical graph. It contains two complementary structures:
+
+- **Edges** connect pairs of problem records and carry a relationship type, direction, and rationale.
+- **Clusters** group several records that share a broad investigation area. Cluster membership is not a claim that every member has a direct edge to every other member.
+
+### Relationship types
 
 - **Shared cause:** multiple problems arise partly from the same underlying condition.
-- **Dependency:** progress on one problem may be necessary for progress on another.
-- **Enabler:** addressing one challenge may expand the options available for another.
-- **Trade-off:** attempts to address one problem may worsen another if impacts are not managed.
-- **Co-investigation:** problems share data, infrastructure, stakeholders, or research methods and may be studied together.
+- **Dependency:** progress on one problem may be necessary for progress on another. Use directed edges when the dependency has a clear direction.
+- **Enabler:** a change in one problem's status may expand or constrain the options available for another.
+- **Trade-off:** addressing one problem may worsen another if impacts are not managed.
+- **Co-investigation:** problems share context, data, stakeholders, infrastructure, or research methods and may be studied together. This does not assert causation.
 
-The current JSON groups are curated **co-investigation clusters**. They are discovery aids, not causal proof. Record-level `related_ids` identify useful connections; contributors should explain the connection when adding or changing a link.
+The current 185 edges are conservatively normalized from the catalog's pre-existing `related_ids` cross-references and are labelled **co-investigation**. Their specific mechanisms have not yet been classified. This avoids inventing causal claims. Future edits may use a more specific type only when the rationale explains the connection and the evidence supports it.
+
+### Direction and evidence
+
+- Use `undirected` when the connection is mutual or its direction is not established.
+- Use `directed` only when the source-to-target relationship has a defensible direction.
+- Every edge needs a plain-language rationale.
+- A relationship is a curated model of a possible connection, not proof of causation.
+- Do not create edges solely because two problems share a broad topic.
 
 ## Risk if unresolved
 
