@@ -3,7 +3,7 @@
 ## Current MVP
 
 ```text
-data/problems.json
+problem_solver/data/problems.json
        |
        v
 problem_solver.catalog
