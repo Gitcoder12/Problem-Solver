@@ -37,6 +37,24 @@ class RelationshipGraphTests(unittest.TestCase):
         }]
         self.assertTrue(any("unknown source" in error for error in validate_relationships(graph, self.known_ids)))
 
+    def test_malformed_unhashable_values_fail_validation_cleanly(self):
+        graph = dict(self.graph)
+        graph["edges"] = list(self.graph["edges"]) + [{
+            "source": "space-01",
+            "target": "space-02",
+            "relationship_type": [],
+            "direction": "undirected",
+            "rationale": "malformed type test",
+        }]
+        graph["clusters"] = list(self.graph["clusters"]) + [{
+            "id": "bad-cluster",
+            "title": "Malformed cluster",
+            "problem_ids": [[]],
+        }]
+        errors = validate_relationships(graph, self.known_ids)
+        self.assertTrue(any("invalid relationship_type" in error for error in errors))
+        self.assertTrue(any("unknown problem id" in error for error in errors))
+
     def test_connections_are_solution_free(self):
         self.assertTrue(all("rationale" in edge for edge in self.graph["edges"]))
         self.assertTrue(all("solution" not in edge for edge in self.graph["edges"]))
