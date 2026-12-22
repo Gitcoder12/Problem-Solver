@@ -1,6 +1,6 @@
 # Catalog schema
 
-The source of truth is `data/problems.json`.
+The source of truth is `problem_solver/data/problems.json`.
 
 The root object contains:
 - `schema_version`: integer identifying the catalog format.
