@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "description": "Curated cross-field clusters. Links indicate shared causes, enabling conditions, dependencies, or opportunities for coordinated investigation; they do not imply that one intervention solves all linked problems.",
+  "clusters": [
+    {
+      "id": "cluster-01",
+      "title": "Sustaining human presence beyond Earth",
+      "problem_ids": [
+        "space-02",
+        "space-03",
+        "space-04",
+        "energy-01",
+        "materials-industry-02",
+        "health-04"
+      ]
+    },
+    {
+      "id": "cluster-02",
+      "title": "Energy transition and industrial capacity",
+      "problem_ids": [
+        "energy-02",
+        "energy-03",
+        "energy-04",
+        "climate-01",
+        "materials-industry-01",
+        "materials-industry-04"
+      ]
+    },
+    {
+      "id": "cluster-03",
+      "title": "Accessible and resilient urban mobility",
+      "problem_ids": [
+        "land-cities-01",
+        "land-cities-04",
+        "transport-01",
+        "transport-03",
+        "transport-06",
+        "climate-02"
+      ]
+    },
+    {
+      "id": "cluster-04",
+      "title": "Water, food, and climate resilience",
+      "problem_ids": [
+        "water-01",
+        "water-02",
+        "water-03",
+        "food-02",
+        "climate-02",
+        "land-cities-03"
+      ]
+    },
+    {
+      "id": "cluster-05",
+      "title": "Food-system sustainability",
+      "problem_ids": [
+        "food-01",
+        "food-02",
+        "food-03",
+        "food-04",
+        "water-02",
+        "climate-03"
+      ]
+    },
+    {
+      "id": "cluster-06",
+      "title": "Global health security",
+      "problem_ids": [
+        "health-01",
+        "health-02",
+        "health-06",
+        "governance-01",
+        "disaster-risk-03"
+      ]
+    },
+    {
+      "id": "cluster-07",
+      "title": "Trustworthy digital society",
+      "problem_ids": [
+        "computing-ai-01",
+        "computing-ai-02",
+        "computing-ai-03",
+        "computing-ai-04",
+        "governance-02",
+        "governance-03"
+      ]
+    },
+    {
+      "id": "cluster-08",
+      "title": "Responsible materials and manufacturing",
+      "problem_ids": [
+        "materials-industry-01",
+        "materials-industry-03",
+        "materials-industry-04",
+        "energy-05",
+        "climate-01"
+      ]
+    },
+    {
+      "id": "cluster-09",
+      "title": "Climate adaptation and ecosystem stability",
+      "problem_ids": [
+        "climate-01",
+        "climate-02",
+        "climate-03",
+        "climate-04",
+        "water-05",
+        "disaster-risk-04"
+      ]
+    },
+    {
+      "id": "cluster-10",
+      "title": "Inclusive economic opportunity",
+      "problem_ids": [
+        "economics-society-01",
+        "economics-society-02",
+        "economics-society-04",
+        "education-01",
+        "governance-04"
+      ]
+    },
+    {
+      "id": "cluster-11",
+      "title": "Low-impact transport systems",
+      "problem_ids": [
+        "transport-02",
+        "transport-04",
+        "transport-05",
+        "energy-03",
+        "climate-01"
+      ]
+    },
+    {
+      "id": "cluster-12",
+      "title": "Fundamental questions about the universe and life",
+      "problem_ids": [
+        "fundamental-science-01",
+        "fundamental-science-02",
+        "fundamental-science-03",
+        "fundamental-science-04",
+        "space-05"
+      ]
+    },
+    {
+      "id": "cluster-13",
+      "title": "Governance of shared risks",
+      "problem_ids": [
+        "governance-01",
+        "governance-02",
+        "governance-03",
+        "governance-06",
+        "computing-ai-01"
+      ]
+    },
+    {
+      "id": "cluster-14",
+      "title": "Learning and human capability",
+      "problem_ids": [
+        "education-01",
+        "education-02",
+        "education-03",
+        "education-05",
+        "economics-society-02"
+      ]
+    },
+    {
+      "id": "cluster-15",
+      "title": "Disaster-resilient communities",
+      "problem_ids": [
+        "disaster-risk-01",
+        "disaster-risk-02",
+        "disaster-risk-03",
+        "disaster-risk-04",
+        "land-cities-06"
+      ]
+    },
+    {
+      "id": "cluster-16",
+      "title": "Ocean and freshwater health",
+      "problem_ids": [
+        "oceans-01",
+        "oceans-02",
+        "oceans-03",
+        "oceans-04",
+        "water-06",
+        "climate-03"
+      ]
+    }
+  ]
+}

@@ -1,75 +1,57 @@
 # Problem-Solver
 
-A searchable, structured index for **DSA, algorithms, mathematical reasoning, problem-solving patterns, and competitive programming**.
+**A cross-disciplinary atlas of real-world problems humanity needs to understand and address.**
 
-Problem-Solver helps you answer three questions quickly:
+This repository catalogs problems—not solutions, coding exercises, or answer dumps. It spans science, engineering, infrastructure, health, society, economics, nature, governance, and human development.
 
-1. What should I solve next?
-2. Which concept or pattern does the problem train?
-3. Where did the problem originate?
+> Every solved problem should help us discover the next unsolved problem.
 
-It is a catalog and learning-workflow tool, not another collection of copied problem statements. Source links point to original platforms; this repository stores metadata and short learning notes.
+## Start here
 
-## Quick start
+- [Global coverage map](catalog/COVERAGE.md) — browse the fields and the current problem inventory.
+- [Structured problem catalog](problem_solver/data/problems.json) — machine-readable records for people, scripts, and AI models.
+- [Problem relationships](catalog/relationships.json) — cross-field clusters showing where problems can be investigated together.
+- [Catalog schema](docs/CATALOG_SCHEMA.md) — how to read and contribute records.
+- [Relationship methodology](docs/PROBLEM_RELATIONSHIPS.md) — dependencies, shared causes, opportunities, and risk.
+- [Sources and evidence policy](sources/README.md) — provenance and uncertainty rules.
 
-Requires Python 3.11+. The MVP uses only the Python standard library.
+## What every problem record contains
+
+- A stable ID, field, and subfield.
+- A plain-language problem statement.
+- Why it matters and the main barriers.
+- What may happen if it remains unresolved.
+- A qualitative risk level and broad time horizon.
+- Related problem IDs and source references.
+
+**No solutions are stored.** The barriers field describes why a problem remains difficult; it is not a proposed answer. Related links identify shared causes, dependencies, or opportunities for joint investigation—not guaranteed solutions.
+
+## Browse and query
+
+Requires Python 3.11+.
 
 ```bash
 python -m problem_solver list
-python -m problem_solver search "binary search"
-python -m problem_solver show two-sum
+python -m problem_solver search "groundwater"
+python -m problem_solver search --field "Energy & Power"
+python -m problem_solver show energy-01
 python -m problem_solver stats
 python -m problem_solver validate
 python -m unittest discover -s tests -v
 ```
 
-Windows PowerShell:
+Install the command with `python -m pip install -e .`, then use `problem-solver`.
 
-```powershell
-py -3.11 -m problem_solver list
-py -3.11 -m problem_solver search graph
-py -3.11 -m problem_solver show two-sum
-py -3.11 -m problem_solver validate
-```
+## Important scope note
 
-Install the CLI locally with `python -m pip install -e .`, then use `problem-solver list`.
+No finite catalog can honestly claim to contain *all* human problems. This release establishes a wide, curated baseline and a structure for continuously expanding it. Coverage gaps are documented rather than hidden. Problem status, risk, and time horizon are qualitative editorial assessments, not predictions or official rankings.
 
-## Catalog snapshot
+## Principles
 
-The starter catalog contains six curated entries. It is intentionally not presented as a comprehensive problem bank.
-
-| Track | Examples |
-|---|---|
-| Arrays & hashing | Two Sum, Product of Array Except Self |
-| Binary search | Search in Rotated Sorted Array |
-| Graphs | Number of Islands |
-| Dynamic programming | Climbing Stairs |
-| Mathematics | Sieve of Eratosthenes |
-
-## Add a problem
-
-Add an entry to `problem_solver/data/problems.json`. Required fields:
-
-- `id`: stable lowercase kebab-case identifier
-- `title`
-- `topic`
-- `difficulty`: `easy`, `medium`, or `hard`
-- `source`
-- `url`: canonical HTTPS source URL
-- `tags`: one or more searchable concepts
-
-See [catalog schema](docs/CATALOG_SCHEMA.md) and [contribution guide](CONTRIBUTING.md).
-
-## Design principles
-
-- **Source-first:** link to original problem platforms; do not copy proprietary statements.
-- **Metadata over duplication:** keep the catalog compact and maintainable.
-- **Honest coverage:** distinguish indexed problems from implemented solutions.
-- **Stable identifiers:** problem IDs should not change when titles or tags improve.
-- **Small dependencies:** standard library only for the catalog MVP.
-
-## Project status
-
-The catalog, CLI, validation, tests and CI form the initial working product. It does not yet submit solutions to judges, scrape external platforms, or track completion across users.
-
-See [ROADMAP.md](ROADMAP.md) for staged development.
+1. Problems first; no solution content.
+2. Broad coverage across disciplines and scales.
+3. Plain language, stable identifiers, and structured metadata.
+4. Traceable sources and explicit uncertainty.
+5. Cross-field relationships without pretending correlation is causation.
+6. Consequences of inaction are visible, including who or what bears the risk.
+7. Community contributions should expand coverage without duplicating or exaggerating claims.

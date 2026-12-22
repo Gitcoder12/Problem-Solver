@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "problem-solver"
-version = "0.1.0"
-description = "A searchable catalog of DSA, algorithms, mathematical reasoning, and competitive programming problems."
+version = "0.2.0"
+description = "A cross-disciplinary catalog of real-world problems, risks, and relationships."
 readme = "README.md"
 requires-python = ">=3.11"
 license = { file = "LICENSE" }

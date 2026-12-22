@@ -1,24 +1,31 @@
-# Catalog schema
+# Problem catalog schema (version 2)
 
-The source of truth is `problem_solver/data/problems.json`.
+The canonical inventory is `problem_solver/data/problems.json`. It contains a `fields` directory and a `problems` array.
 
-The root object contains:
-- `schema_version`: integer identifying the catalog format.
-- `problems`: array of problem metadata records.
+Each problem record has:
 
-Each record requires:
+| Field | Meaning |
+|---|---|
+| `id` | Stable unique kebab-case identifier |
+| `title` | Short problem name |
+| `field`, `subfield` | Primary discipline and narrower area |
+| `problem` | Neutral, plain-language statement of the challenge |
+| `why_it_matters` | Stakes and affected systems or people |
+| `barriers` | Known constraints that make progress difficult; not proposed solutions |
+| `if_unresolved` | Plausible consequences of continued inaction |
+| `risk_level` | Qualitative editorial label: critical, high, medium, or low |
+| `horizon` | Broad planning horizon: near, medium, or long |
+| `status` | Editorial catalog status, not a claim of solved/unsolved consensus |
+| `tags` | Searchable concepts |
+| `related_ids` | Other records with meaningful connections |
+| `source_refs` | Source organizations listed in `sources/README.md` |
 
-| Field | Type | Rule |
-|---|---|---|
-| id | string | Unique lowercase kebab-case stable ID |
-| title | string | Non-empty display title |
-| topic | string | Primary learning area |
-| difficulty | string | `easy`, `medium`, or `hard` |
-| source | string | Original platform or reference |
-| url | string | Absolute HTTPS URL |
-| tags | string[] | At least one non-empty concept tag |
-| summary | string | Optional short learning note |
+## Rules
 
-Do not store copied proprietary problem statements, solutions, user credentials, or personal progress in the shared catalog.
-
-IDs are permanent references. If a title changes, keep the ID stable. Prefer one primary topic and multiple precise tags over duplicate catalog entries.
+- Do not put solutions, code, answer outlines, or implementation recipes in records.
+- Do not copy proprietary problem statements; write original neutral summaries and link to authoritative sources.
+- Separate observed facts from plausible consequences and editorial judgments.
+- Risk and horizon labels are qualitative, not calibrated forecasts or official ratings.
+- A relationship is not automatically a dependency. Explain the connection type in relationship documentation.
+- Keep IDs stable. Avoid duplicate records; use related links for overlapping problems.
+- Add regional context when a problem is not universal; do not erase differences between communities.
