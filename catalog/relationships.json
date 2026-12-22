@@ -21,7 +21,7 @@
         "energy-02",
         "energy-03",
         "energy-04",
-        "climate-01",
+        "climate-ecosystems-01",
         "materials-industry-01",
         "materials-industry-04"
       ]
@@ -35,7 +35,7 @@
         "transport-01",
         "transport-03",
         "transport-06",
-        "climate-02"
+        "climate-ecosystems-02"
       ]
     },
     {
@@ -46,7 +46,7 @@
         "water-02",
         "water-03",
         "food-02",
-        "climate-02",
+        "climate-ecosystems-02",
         "land-cities-03"
       ]
     },
@@ -59,7 +59,7 @@
         "food-03",
         "food-04",
         "water-02",
-        "climate-03"
+        "climate-ecosystems-03"
       ]
     },
     {
@@ -93,17 +93,17 @@
         "materials-industry-03",
         "materials-industry-04",
         "energy-05",
-        "climate-01"
+        "climate-ecosystems-01"
       ]
     },
     {
       "id": "cluster-09",
       "title": "Climate adaptation and ecosystem stability",
       "problem_ids": [
-        "climate-01",
-        "climate-02",
-        "climate-03",
-        "climate-04",
+        "climate-ecosystems-01",
+        "climate-ecosystems-02",
+        "climate-ecosystems-03",
+        "climate-ecosystems-04",
         "water-05",
         "disaster-risk-04"
       ]
@@ -127,7 +127,7 @@
         "transport-04",
         "transport-05",
         "energy-03",
-        "climate-01"
+        "climate-ecosystems-01"
       ]
     },
     {
@@ -183,7 +183,7 @@
         "oceans-03",
         "oceans-04",
         "water-06",
-        "climate-03"
+        "climate-ecosystems-03"
       ]
     }
   ]
