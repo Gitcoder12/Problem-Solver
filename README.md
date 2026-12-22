@@ -15,6 +15,52 @@ This repository catalogs problems—not solutions, coding exercises, or answer d
 - [Relationship methodology](docs/PROBLEM_RELATIONSHIPS.md) — relationship integrity, evidence limitations, and risk methodology.
 - [Sources and evidence policy](sources/README.md) — provenance and uncertainty rules.
 
+## The relationship graph
+
+The atlas is not just a list. Problems overlap across disciplines: a challenge in one field can share context with challenges in several others. The graph below gives a readable, high-level view of the **16 cross-field investigation clusters** and the problem records they share.
+
+```mermaid
+flowchart LR
+  C01["01 · Sustaining human presence beyond Earth"]
+  C02["02 · Energy transition and industrial capacity"]
+  C03["03 · Accessible and resilient urban mobility"]
+  C04["04 · Water, food, and climate resilience"]
+  C05["05 · Food-system sustainability"]
+  C06["06 · Global health security"]
+  C07["07 · Trustworthy digital society"]
+  C08["08 · Responsible materials and manufacturing"]
+  C09["09 · Climate adaptation and ecosystem stability"]
+  C10["10 · Inclusive economic opportunity"]
+  C11["11 · Low-impact transport systems"]
+  C12["12 · Fundamental questions about the universe and life"]
+  C13["13 · Governance of shared risks"]
+  C14["14 · Learning and human capability"]
+  C15["15 · Disaster-resilient communities"]
+  C16["16 · Ocean and freshwater health"]
+  C02 ---|3 shared records| C08
+  C02 ---|1 shared record| C09
+  C02 ---|2 shared records| C11
+  C03 ---|1 shared record| C04
+  C03 ---|1 shared record| C09
+  C04 ---|2 shared records| C05
+  C04 ---|1 shared record| C09
+  C05 ---|1 shared record| C09
+  C05 ---|1 shared record| C16
+  C06 ---|1 shared record| C13
+  C06 ---|1 shared record| C15
+  C07 ---|3 shared records| C13
+  C08 ---|1 shared record| C09
+  C08 ---|1 shared record| C11
+  C09 ---|1 shared record| C11
+  C09 ---|1 shared record| C15
+  C09 ---|1 shared record| C16
+  C10 ---|2 shared records| C14
+```
+
+*An edge means the two clusters share one or more catalog records. It is a navigation aid—not proof of causation, dependency, or a proposed solution. The underlying dataset currently contains **185 undirected co-investigation links**.*
+
+For the complete machine-readable graph, see [relationships.json](problem_solver/data/relationships.json). To inspect the records connected to a specific problem, run `python -m problem_solver connections <problem-id>`.
+
 ## What every problem record contains
 
 - A stable ID, field, and subfield.
