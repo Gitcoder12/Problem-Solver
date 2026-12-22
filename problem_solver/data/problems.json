@@ -158,11 +158,11 @@
         "NASA"
       ],
       "related_ids": [
-        "space-03",
-        "space-04",
         "energy-01",
+        "health-04",
         "materials-industry-02",
-        "health-04"
+        "space-03",
+        "space-04"
       ]
     },
     {
@@ -185,11 +185,11 @@
         "NASA"
       ],
       "related_ids": [
-        "space-02",
-        "space-04",
         "energy-01",
+        "health-04",
         "materials-industry-02",
-        "health-04"
+        "space-02",
+        "space-04"
       ]
     },
     {
@@ -212,11 +212,11 @@
         "NASA"
       ],
       "related_ids": [
-        "space-02",
-        "space-03",
         "energy-01",
+        "health-04",
         "materials-industry-02",
-        "health-04"
+        "space-02",
+        "space-03"
       ]
     },
     {
@@ -286,11 +286,11 @@
         "International Energy Agency"
       ],
       "related_ids": [
+        "health-04",
+        "materials-industry-02",
         "space-02",
         "space-03",
-        "space-04",
-        "materials-industry-02",
-        "health-04"
+        "space-04"
       ]
     },
     {
@@ -313,9 +313,9 @@
         "International Energy Agency"
       ],
       "related_ids": [
+        "climate-ecosystems-01",
         "energy-03",
         "energy-04",
-        "climate-ecosystems-01",
         "materials-industry-01",
         "materials-industry-04"
       ]
@@ -340,9 +340,9 @@
         "International Energy Agency"
       ],
       "related_ids": [
+        "climate-ecosystems-01",
         "energy-02",
         "energy-04",
-        "climate-ecosystems-01",
         "materials-industry-01",
         "materials-industry-04",
         "transport-02",
@@ -370,9 +370,9 @@
         "International Energy Agency"
       ],
       "related_ids": [
+        "climate-ecosystems-01",
         "energy-02",
         "energy-03",
-        "climate-ecosystems-01",
         "materials-industry-01",
         "materials-industry-04"
       ]
@@ -397,10 +397,10 @@
         "International Energy Agency"
       ],
       "related_ids": [
+        "climate-ecosystems-01",
         "materials-industry-01",
         "materials-industry-03",
-        "materials-industry-04",
-        "climate-ecosystems-01"
+        "materials-industry-04"
       ]
     },
     {
@@ -444,11 +444,11 @@
         "UN-Habitat"
       ],
       "related_ids": [
+        "climate-ecosystems-02",
         "land-cities-04",
         "transport-01",
         "transport-03",
-        "transport-06",
-        "climate-ecosystems-02"
+        "transport-06"
       ]
     },
     {
@@ -492,11 +492,11 @@
         "UN-Habitat"
       ],
       "related_ids": [
+        "climate-ecosystems-02",
+        "food-02",
         "water-01",
         "water-02",
-        "water-03",
-        "food-02",
-        "climate-ecosystems-02"
+        "water-03"
       ]
     },
     {
@@ -519,11 +519,11 @@
         "UN-Habitat"
       ],
       "related_ids": [
+        "climate-ecosystems-02",
         "land-cities-01",
         "transport-01",
         "transport-03",
-        "transport-06",
-        "climate-ecosystems-02"
+        "transport-06"
       ]
     },
     {
@@ -593,11 +593,11 @@
         "UN-Water"
       ],
       "related_ids": [
-        "water-02",
-        "water-03",
-        "food-02",
         "climate-ecosystems-02",
-        "land-cities-03"
+        "food-02",
+        "land-cities-03",
+        "water-02",
+        "water-03"
       ]
     },
     {
@@ -620,15 +620,15 @@
         "UN-Water"
       ],
       "related_ids": [
-        "water-01",
-        "water-03",
-        "food-02",
         "climate-ecosystems-02",
-        "land-cities-03",
+        "climate-ecosystems-03",
         "food-01",
+        "food-02",
         "food-03",
         "food-04",
-        "climate-ecosystems-03"
+        "land-cities-03",
+        "water-01",
+        "water-03"
       ]
     },
     {
@@ -651,11 +651,11 @@
         "UN-Water"
       ],
       "related_ids": [
-        "water-01",
-        "water-02",
-        "food-02",
         "climate-ecosystems-02",
-        "land-cities-03"
+        "food-02",
+        "land-cities-03",
+        "water-01",
+        "water-02"
       ]
     },
     {
@@ -726,11 +726,11 @@
         "UN-Water"
       ],
       "related_ids": [
+        "climate-ecosystems-03",
         "oceans-01",
         "oceans-02",
         "oceans-03",
-        "oceans-04",
-        "climate-ecosystems-03"
+        "oceans-04"
       ]
     },
     {
@@ -753,11 +753,11 @@
         "Food and Agriculture Organization"
       ],
       "related_ids": [
+        "climate-ecosystems-03",
         "food-02",
         "food-03",
         "food-04",
-        "water-02",
-        "climate-ecosystems-03"
+        "water-02"
       ]
     },
     {
@@ -780,15 +780,15 @@
         "Food and Agriculture Organization"
       ],
       "related_ids": [
-        "water-01",
-        "water-02",
-        "water-03",
         "climate-ecosystems-02",
-        "land-cities-03",
+        "climate-ecosystems-03",
         "food-01",
         "food-03",
         "food-04",
-        "climate-ecosystems-03"
+        "land-cities-03",
+        "water-01",
+        "water-02",
+        "water-03"
       ]
     },
     {
@@ -811,11 +811,11 @@
         "Food and Agriculture Organization"
       ],
       "related_ids": [
+        "climate-ecosystems-03",
         "food-01",
         "food-02",
         "food-04",
-        "water-02",
-        "climate-ecosystems-03"
+        "water-02"
       ]
     },
     {
@@ -838,11 +838,11 @@
         "Food and Agriculture Organization"
       ],
       "related_ids": [
+        "climate-ecosystems-03",
         "food-01",
         "food-02",
         "food-03",
-        "water-02",
-        "climate-ecosystems-03"
+        "water-02"
       ]
     },
     {
@@ -907,10 +907,10 @@
         "World Health Organization"
       ],
       "related_ids": [
-        "health-02",
-        "health-06",
+        "disaster-risk-03",
         "governance-01",
-        "disaster-risk-03"
+        "health-02",
+        "health-06"
       ]
     },
     {
@@ -933,10 +933,10 @@
         "World Health Organization"
       ],
       "related_ids": [
-        "health-01",
-        "health-06",
+        "disaster-risk-03",
         "governance-01",
-        "disaster-risk-03"
+        "health-01",
+        "health-06"
       ]
     },
     {
@@ -980,11 +980,11 @@
         "World Health Organization"
       ],
       "related_ids": [
+        "energy-01",
+        "materials-industry-02",
         "space-02",
         "space-03",
-        "space-04",
-        "energy-01",
-        "materials-industry-02"
+        "space-04"
       ]
     },
     {
@@ -1028,10 +1028,10 @@
         "World Health Organization"
       ],
       "related_ids": [
-        "health-01",
-        "health-02",
+        "disaster-risk-03",
         "governance-01",
-        "disaster-risk-03"
+        "health-01",
+        "health-02"
       ]
     },
     {
@@ -1057,9 +1057,9 @@
         "computing-ai-02",
         "computing-ai-03",
         "computing-ai-04",
+        "governance-01",
         "governance-02",
         "governance-03",
-        "governance-01",
         "governance-06"
       ]
     },
@@ -1206,13 +1206,13 @@
         "International Energy Agency"
       ],
       "related_ids": [
+        "climate-ecosystems-01",
         "energy-02",
         "energy-03",
         "energy-04",
-        "climate-ecosystems-01",
-        "materials-industry-04",
+        "energy-05",
         "materials-industry-03",
-        "energy-05"
+        "materials-industry-04"
       ]
     },
     {
@@ -1235,11 +1235,11 @@
         "International Energy Agency"
       ],
       "related_ids": [
+        "energy-01",
+        "health-04",
         "space-02",
         "space-03",
-        "space-04",
-        "energy-01",
-        "health-04"
+        "space-04"
       ]
     },
     {
@@ -1262,10 +1262,10 @@
         "International Energy Agency"
       ],
       "related_ids": [
-        "materials-industry-01",
-        "materials-industry-04",
+        "climate-ecosystems-01",
         "energy-05",
-        "climate-ecosystems-01"
+        "materials-industry-01",
+        "materials-industry-04"
       ]
     },
     {
@@ -1288,13 +1288,13 @@
         "International Energy Agency"
       ],
       "related_ids": [
+        "climate-ecosystems-01",
         "energy-02",
         "energy-03",
         "energy-04",
-        "climate-ecosystems-01",
+        "energy-05",
         "materials-industry-01",
-        "materials-industry-03",
-        "energy-05"
+        "materials-industry-03"
       ]
     },
     {
@@ -1358,7 +1358,20 @@
       "source_refs": [
         "IPCC"
       ],
-      "related_ids": []
+      "related_ids": [
+        "disaster-risk-04",
+        "energy-02",
+        "energy-03",
+        "energy-04",
+        "energy-05",
+        "materials-industry-01",
+        "materials-industry-03",
+        "materials-industry-04",
+        "transport-02",
+        "transport-04",
+        "transport-05",
+        "water-05"
+      ]
     },
     {
       "id": "climate-ecosystems-02",
@@ -1379,7 +1392,20 @@
       "source_refs": [
         "IPCC"
       ],
-      "related_ids": []
+      "related_ids": [
+        "disaster-risk-04",
+        "food-02",
+        "land-cities-01",
+        "land-cities-03",
+        "land-cities-04",
+        "transport-01",
+        "transport-03",
+        "transport-06",
+        "water-01",
+        "water-02",
+        "water-03",
+        "water-05"
+      ]
     },
     {
       "id": "climate-ecosystems-03",
@@ -1400,7 +1426,20 @@
       "source_refs": [
         "IPCC"
       ],
-      "related_ids": []
+      "related_ids": [
+        "disaster-risk-04",
+        "food-01",
+        "food-02",
+        "food-03",
+        "food-04",
+        "oceans-01",
+        "oceans-02",
+        "oceans-03",
+        "oceans-04",
+        "water-02",
+        "water-05",
+        "water-06"
+      ]
     },
     {
       "id": "climate-ecosystems-04",
@@ -1421,7 +1460,10 @@
       "source_refs": [
         "IPCC"
       ],
-      "related_ids": []
+      "related_ids": [
+        "disaster-risk-04",
+        "water-05"
+      ]
     },
     {
       "id": "climate-ecosystems-05",
@@ -1514,10 +1556,10 @@
         "economics-society-01",
         "economics-society-04",
         "education-01",
-        "governance-04",
         "education-02",
         "education-03",
-        "education-05"
+        "education-05",
+        "governance-04"
       ]
     },
     {
@@ -1629,11 +1671,11 @@
         "International Transport Forum"
       ],
       "related_ids": [
+        "climate-ecosystems-02",
         "land-cities-01",
         "land-cities-04",
         "transport-03",
-        "transport-06",
-        "climate-ecosystems-02"
+        "transport-06"
       ]
     },
     {
@@ -1656,10 +1698,10 @@
         "International Transport Forum"
       ],
       "related_ids": [
-        "transport-04",
-        "transport-05",
+        "climate-ecosystems-01",
         "energy-03",
-        "climate-ecosystems-01"
+        "transport-04",
+        "transport-05"
       ]
     },
     {
@@ -1682,11 +1724,11 @@
         "International Transport Forum"
       ],
       "related_ids": [
+        "climate-ecosystems-02",
         "land-cities-01",
         "land-cities-04",
         "transport-01",
-        "transport-06",
-        "climate-ecosystems-02"
+        "transport-06"
       ]
     },
     {
@@ -1709,10 +1751,10 @@
         "International Transport Forum"
       ],
       "related_ids": [
-        "transport-02",
-        "transport-05",
+        "climate-ecosystems-01",
         "energy-03",
-        "climate-ecosystems-01"
+        "transport-02",
+        "transport-05"
       ]
     },
     {
@@ -1735,10 +1777,10 @@
         "International Transport Forum"
       ],
       "related_ids": [
-        "transport-02",
-        "transport-04",
+        "climate-ecosystems-01",
         "energy-03",
-        "climate-ecosystems-01"
+        "transport-02",
+        "transport-04"
       ]
     },
     {
@@ -1761,11 +1803,11 @@
         "International Transport Forum"
       ],
       "related_ids": [
+        "climate-ecosystems-02",
         "land-cities-01",
         "land-cities-04",
         "transport-01",
-        "transport-03",
-        "climate-ecosystems-02"
+        "transport-03"
       ]
     },
     {
@@ -1934,11 +1976,11 @@
         "UNESCO Intergovernmental Oceanographic Commission"
       ],
       "related_ids": [
+        "climate-ecosystems-03",
         "oceans-02",
         "oceans-03",
         "oceans-04",
-        "water-06",
-        "climate-ecosystems-03"
+        "water-06"
       ]
     },
     {
@@ -1961,11 +2003,11 @@
         "UNESCO Intergovernmental Oceanographic Commission"
       ],
       "related_ids": [
+        "climate-ecosystems-03",
         "oceans-01",
         "oceans-03",
         "oceans-04",
-        "water-06",
-        "climate-ecosystems-03"
+        "water-06"
       ]
     },
     {
@@ -1988,11 +2030,11 @@
         "UNESCO Intergovernmental Oceanographic Commission"
       ],
       "related_ids": [
+        "climate-ecosystems-03",
         "oceans-01",
         "oceans-02",
         "oceans-04",
-        "water-06",
-        "climate-ecosystems-03"
+        "water-06"
       ]
     },
     {
@@ -2015,11 +2057,11 @@
         "UNESCO Intergovernmental Oceanographic Commission"
       ],
       "related_ids": [
+        "climate-ecosystems-03",
         "oceans-01",
         "oceans-02",
         "oceans-03",
-        "water-06",
-        "climate-ecosystems-03"
+        "water-06"
       ]
     },
     {
@@ -2084,14 +2126,14 @@
         "United Nations"
       ],
       "related_ids": [
-        "health-01",
-        "health-02",
-        "health-06",
+        "computing-ai-01",
         "disaster-risk-03",
         "governance-02",
         "governance-03",
         "governance-06",
-        "computing-ai-01"
+        "health-01",
+        "health-02",
+        "health-06"
       ]
     },
     {
@@ -2118,8 +2160,8 @@
         "computing-ai-02",
         "computing-ai-03",
         "computing-ai-04",
-        "governance-03",
         "governance-01",
+        "governance-03",
         "governance-06"
       ]
     },
@@ -2147,8 +2189,8 @@
         "computing-ai-02",
         "computing-ai-03",
         "computing-ai-04",
-        "governance-02",
         "governance-01",
+        "governance-02",
         "governance-06"
       ]
     },
@@ -2219,10 +2261,10 @@
         "United Nations"
       ],
       "related_ids": [
+        "computing-ai-01",
         "governance-01",
         "governance-02",
-        "governance-03",
-        "computing-ai-01"
+        "governance-03"
       ]
     },
     {
@@ -2248,10 +2290,10 @@
         "economics-society-01",
         "economics-society-02",
         "economics-society-04",
-        "governance-04",
         "education-02",
         "education-03",
-        "education-05"
+        "education-05",
+        "governance-04"
       ]
     },
     {
@@ -2274,10 +2316,10 @@
         "UNESCO"
       ],
       "related_ids": [
+        "economics-society-02",
         "education-01",
         "education-03",
-        "education-05",
-        "economics-society-02"
+        "education-05"
       ]
     },
     {
@@ -2300,10 +2342,10 @@
         "UNESCO"
       ],
       "related_ids": [
+        "economics-society-02",
         "education-01",
         "education-02",
-        "education-05",
-        "economics-society-02"
+        "education-05"
       ]
     },
     {
@@ -2347,10 +2389,10 @@
         "UNESCO"
       ],
       "related_ids": [
+        "economics-society-02",
         "education-01",
         "education-02",
-        "education-03",
-        "economics-society-02"
+        "education-03"
       ]
     },
     {
@@ -2446,13 +2488,13 @@
         "UN Office for Disaster Risk Reduction"
       ],
       "related_ids": [
-        "health-01",
-        "health-02",
-        "health-06",
-        "governance-01",
         "disaster-risk-01",
         "disaster-risk-02",
         "disaster-risk-04",
+        "governance-01",
+        "health-01",
+        "health-02",
+        "health-06",
         "land-cities-06"
       ]
     },
@@ -2480,11 +2522,11 @@
         "climate-ecosystems-02",
         "climate-ecosystems-03",
         "climate-ecosystems-04",
-        "water-05",
         "disaster-risk-01",
         "disaster-risk-02",
         "disaster-risk-03",
-        "land-cities-06"
+        "land-cities-06",
+        "water-05"
       ]
     },
     {
