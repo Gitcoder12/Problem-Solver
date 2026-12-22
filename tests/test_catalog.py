@@ -1,6 +1,7 @@
 import json
 import tempfile
 import unittest
+from dataclasses import replace
 from pathlib import Path
 
 from problem_solver.catalog import (
@@ -42,10 +43,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_non_https_url_is_rejected(self):
         problem = self.problems[0]
-        invalid = Problem(**{**problem.__dict__, "url": "http://example.com"}) if hasattr(problem, "__dict__") else Problem(
-            problem.id, problem.title, problem.topic, problem.difficulty, problem.source,
-            "http://example.com", problem.tags, problem.summary
-        )
+        invalid = replace(problem, url="http://example.com")
         self.assertTrue(any("HTTPS" in error for error in validate_catalog([invalid])))
 
     def test_malformed_catalog_fails_clearly(self):
