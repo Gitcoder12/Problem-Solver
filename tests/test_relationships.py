@@ -38,8 +38,8 @@ class RelationshipGraphTests(unittest.TestCase):
         self.assertTrue(any("unknown source" in error for error in validate_relationships(graph, self.known_ids)))
 
     def test_connections_are_solution_free(self):
-        self.assertNotIn("solution", self.graph["description"].casefold())
         self.assertTrue(all("rationale" in edge for edge in self.graph["edges"]))
+        self.assertTrue(all("solution" not in edge for edge in self.graph["edges"]))
 
 
 if __name__ == "__main__":
