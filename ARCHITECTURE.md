@@ -1,17 +1,20 @@
 # Architecture
 
 ```text
-problem_solver/data/problems.json  <- canonical structured inventory
-          |                         fields + problem records
-          v
-problem_solver.catalog             <- load / validate / search / stats
+problem_solver/data/problems.json       <- canonical structured inventory
+problem_solver/data/relationships.json  <- typed relationship edges & clusters
           |
           v
-problem_solver.cli                 <- terminal browsing
+problem_solver.catalog                  <- load / validate / search / stats
+problem_solver.relationships            <- load / validate graph & parity
+          |
+          v
+problem_solver.cli                      <- terminal browsing & validation
 
-catalog/relationships.json         <- cross-field co-investigation clusters
-catalog/COVERAGE.md                <- human-readable field inventory
-sources/README.md                  <- source and evidence policy
+catalog/COVERAGE.md                     <- human-readable field inventory
+docs/CATALOG_SCHEMA.md                  <- schema v2 specification
+docs/PROBLEM_RELATIONSHIPS.md           <- relationship & risk methodology
+sources/README.md                       <- source and evidence policy
 ```
 
-The JSON inventory is the source of truth. Markdown files provide readable navigation and methodology. The CLI does not generate solutions or scrape external platforms. Relationship clusters are editorial discovery aids, not causal models.
+The JSON files under `problem_solver/data/` are the source of truth. Markdown files provide readable navigation and methodology. The CLI does not generate solutions or scrape external platforms. Relationship clusters and co-investigation edges are editorial discovery aids, not causal models.

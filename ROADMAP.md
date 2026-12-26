@@ -6,7 +6,7 @@
 - [x] Describe problem, importance, barriers, and consequences if unresolved.
 - [x] Add cross-field relationship clusters and related IDs.
 - [x] Document qualitative risk, time horizon, uncertainty, and evidence rules.
-- [x] Provide CLI list/search/show/stats/validate support for the global catalog.
+- [x] Provide CLI list/search/show/connections/stats/validate support for the global catalog.
 
 ## Continuous catalog improvement
 - [ ] Expand every field with region-specific and community-defined problems.

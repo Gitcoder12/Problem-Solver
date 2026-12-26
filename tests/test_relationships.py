@@ -58,7 +58,7 @@ class RelationshipGraphTests(unittest.TestCase):
 
     def test_edges_are_unique_and_non_reflexive(self):
         pairs = [(edge["source"], edge["target"]) for edge in self.graph["edges"]]
-        self.assertEqual(len(pairs), len(set(tuple(sorted(pair)) for pair in pairs)))
+        self.assertEqual(len(pairs), len({tuple(sorted(pair)) for pair in pairs}))
         self.assertTrue(all(source != target for source, target in pairs))
 
     def test_unknown_problem_is_rejected(self):
@@ -78,7 +78,7 @@ class RelationshipGraphTests(unittest.TestCase):
             "source": "space-01",
             "target": "space-02",
             "relationship_type": [],
-            "direction": "undirected",
+            "direction": ["undirected"],
             "rationale": "malformed type test",
         }]
         graph["clusters"] = list(self.graph["clusters"]) + [{
@@ -88,7 +88,26 @@ class RelationshipGraphTests(unittest.TestCase):
         }]
         errors = validate_relationships(graph, self.known_ids)
         self.assertTrue(any("invalid relationship_type" in error for error in errors))
+        self.assertTrue(any("direction must be directed or undirected" in error for error in errors))
         self.assertTrue(any("unknown problem id" in error for error in errors))
+        self.assertFalse(any("duplicate problem IDs" in error for error in errors))
+
+    def test_non_dict_payload_and_self_edge_are_rejected_cleanly(self):
+        self.assertEqual(
+            validate_relationships(["not-an-object"], self.known_ids),  # type: ignore[arg-type]
+            ["relationship graph: payload must be an object."],
+        )
+        graph = dict(self.graph)
+        graph["edges"] = list(self.graph["edges"]) + [{
+            "source": "space-01",
+            "target": "space-01",
+            "relationship_type": "co-investigation",
+            "direction": "undirected",
+            "rationale": "self link test",
+        }]
+        errors = validate_relationships(graph, self.known_ids, expected_pairs=self.expected_pairs)
+        self.assertTrue(any("self-relationships are not allowed" in error for error in errors))
+        self.assertFalse(any("edges without catalog cross-references" in error for error in errors))
 
     def test_connections_are_solution_free(self):
         self.assertTrue(all("rationale" in edge for edge in self.graph["edges"]))

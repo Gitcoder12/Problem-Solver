@@ -11,6 +11,7 @@ The catalog uses institutional source portals as starting points for further res
 | Food and Agriculture Organization | Food & Agriculture | https://www.fao.org/ |
 | World Health Organization | Health & Biology | https://www.who.int/ |
 | NIST | Computing, AI & Information | https://www.nist.gov/artificial-intelligence |
+| International Energy Agency | Materials, Manufacturing & Industry | https://www.iea.org/topics/industry |
 | IPCC | Climate & Ecosystems | https://www.ipcc.ch/ |
 | World Bank | Economics, Work & Society | https://www.worldbank.org/ |
 | International Transport Forum | Transportation & Logistics | https://www.itf-oecd.org/ |
@@ -19,14 +20,6 @@ The catalog uses institutional source portals as starting points for further res
 | United Nations | Governance, Law & Collective Action | https://www.un.org/ |
 | UNESCO | Education, Knowledge & Human Potential | https://www.unesco.org/en/education |
 | UN Office for Disaster Risk Reduction | Disaster Risk & Human Security | https://www.undrr.org/ |
-| UNESCO | Education and culture | https://www.unesco.org/ |
-| UN-Habitat | Cities and settlements | https://unhabitat.org/ |
-| UN-Water | Water and sanitation | https://www.unwater.org/ |
-| WHO | Health | https://www.who.int/ |
-| IPCC | Climate science and impacts | https://www.ipcc.ch/ |
-| World Bank | Development and poverty | https://www.worldbank.org/ |
-| NIST | AI and technology risk | https://www.nist.gov/ |
-| UNDRR | Disaster risk reduction | https://www.undrr.org/ |
 
 ## Contribution standard
 

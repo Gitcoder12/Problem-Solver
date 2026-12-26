@@ -2,7 +2,7 @@ name: tests
 
 on:
   push:
-    branches: [main, "build/**", "catalog/**", "feature/**"]
+    branches: [main, "build/**", "catalog/**", "feature/**", "maintenance/**"]
   pull_request:
     branches: [main]
 
@@ -29,5 +29,9 @@ jobs:
         run: problem-solver validate
       - name: Smoke-test CLI
         run: |
+          problem-solver --version
           problem-solver list
           problem-solver search "fusion energy"
+          problem-solver show energy-01
+          problem-solver connections energy-01
+          problem-solver stats
